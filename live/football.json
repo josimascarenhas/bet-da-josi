@@ -1,10 +1,10 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-28T22:32:21-03:00",
+    "atualizadoEm": "2026-11-29T06:54:20-03:00",
     "fonte": "CBF / GE / modelo xG / calendário",
-    "jogosFinalizados": 444,
+    "jogosFinalizados": 446,
     "timesAtualizados": 118,
-    "placaresFonte": "calendário + ge.globo.com + openligadb.de"
+    "placaresFonte": "calendário + ge.globo.com + openligadb.de + 365scores.com"
   },
   "competicoes": {
     "brasileirao": {
@@ -16,17 +16,17 @@
         "Athletico-PR",
         "Cruzeiro",
         "Bragantino",
+        "Bahia",
         "Santos",
         "Corinthians",
         "Coritiba",
-        "Bahia",
         "Vitoria",
         "Internacional",
+        "Mirassol",
         "Gremio",
         "Vasco",
         "Remo",
         "Botafogo",
-        "Mirassol",
         "Atletico-MG",
         "Chapecoense",
         "Sao-Paulo"
@@ -375,7 +375,7 @@
       },
       "desfalques": [
         {
-          "jogador": "Bruno Henrique e Léo Pereira estão fora ",
+          "jogador": "BH e LÃ©o Pereira estÃ£o fora do jogo; v",
           "motivo": "notícia GE",
           "impacto": "medio"
         }
@@ -485,9 +485,9 @@
         },
         "vitorias": 17,
         "empates": 6,
-        "derrotas": 10,
-        "golsPro": 51,
-        "golsContra": 40
+        "derrotas": 11,
+        "golsPro": 52,
+        "golsContra": 42
       },
       "desfalques": [
         {
@@ -811,8 +811,8 @@
     },
     "Bahia": {
       "brasileirao": {
-        "posicao": 10,
-        "pontos": 46,
+        "posicao": 7,
+        "pontos": 49,
         "ultimos5": [
           "E 1-1 COR",
           "E 0-0",
@@ -839,20 +839,15 @@
           "gpg": 1.42,
           "gsg": 1.42
         },
-        "vitorias": 12,
+        "vitorias": 13,
         "empates": 10,
         "derrotas": 11,
-        "golsPro": 46,
-        "golsContra": 46
+        "golsPro": 48,
+        "golsContra": 47
       },
       "desfalques": [
         {
           "jogador": "Relacionados",
-          "motivo": "notícia GE",
-          "impacto": "medio"
-        },
-        {
-          "jogador": "EscalaÃ§Ã£o do Bahia contra o Botafogo",
           "motivo": "notícia GE",
           "impacto": "medio"
         }
@@ -1007,7 +1002,7 @@
     },
     "Coritiba": {
       "brasileirao": {
-        "posicao": 9,
+        "posicao": 10,
         "pontos": 47,
         "ultimos5": [
           "E 0-0",
@@ -1220,7 +1215,7 @@
     },
     "Corinthians": {
       "brasileirao": {
-        "posicao": 8,
+        "posicao": 9,
         "pontos": 47,
         "ultimos5": [
           "E 1-1",
@@ -1341,7 +1336,7 @@
     },
     "Botafogo": {
       "brasileirao": {
-        "posicao": 16,
+        "posicao": 17,
         "pontos": 37,
         "ultimos5": [
           "E 0-0 VIT",
@@ -1371,9 +1366,9 @@
         },
         "vitorias": 9,
         "empates": 10,
-        "derrotas": 14,
-        "golsPro": 42,
-        "golsContra": 55
+        "derrotas": 15,
+        "golsPro": 43,
+        "golsContra": 57
       },
       "desfalques": [
         {
@@ -1647,7 +1642,7 @@
     },
     "Santos": {
       "brasileirao": {
-        "posicao": 7,
+        "posicao": 8,
         "pontos": 48,
         "ultimos5": [
           "D 1-2",
@@ -1767,7 +1762,7 @@
     },
     "Gremio": {
       "brasileirao": {
-        "posicao": 13,
+        "posicao": 14,
         "pontos": 38,
         "ultimos5": [
           "D 1-2",
@@ -2001,8 +1996,8 @@
     },
     "Mirassol": {
       "brasileirao": {
-        "posicao": 17,
-        "pontos": 36,
+        "posicao": 13,
+        "pontos": 39,
         "ultimos5": [
           "E 1-1",
           "V 2-1 REM",
@@ -2029,11 +2024,11 @@
           "gpg": 0.91,
           "gsg": 1.64
         },
-        "vitorias": 9,
+        "vitorias": 10,
         "empates": 9,
         "derrotas": 15,
-        "golsPro": 38,
-        "golsContra": 48
+        "golsPro": 40,
+        "golsContra": 49
       },
       "desfalques": [
         {
@@ -2111,7 +2106,7 @@
     },
     "Remo": {
       "brasileirao": {
-        "posicao": 15,
+        "posicao": 16,
         "pontos": 37,
         "ultimos5": [
           "V 2-0 VIT",
@@ -2204,7 +2199,7 @@
     },
     "Vasco": {
       "brasileirao": {
-        "posicao": 14,
+        "posicao": 15,
         "pontos": 38,
         "ultimos5": [
           "D 0-1",
@@ -2240,12 +2235,7 @@
       },
       "desfalques": [
         {
-          "jogador": "Colidio e Saldivia são desfalques no Vas",
-          "motivo": "notícia GE",
-          "impacto": "medio"
-        },
-        {
-          "jogador": "EscalaÃ§Ã£o do Vasco",
+          "jogador": "Colidio e Saldivia sÃ£o desfalques contr",
           "motivo": "notícia GE",
           "impacto": "medio"
         }
