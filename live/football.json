@@ -1,10 +1,10 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-29T06:54:20-03:00",
+    "atualizadoEm": "2026-11-29T15:33:00-03:00",
     "fonte": "CBF / GE / modelo xG / calendário",
-    "jogosFinalizados": 446,
+    "jogosFinalizados": 447,
     "timesAtualizados": 118,
-    "placaresFonte": "calendário + ge.globo.com + openligadb.de + 365scores.com"
+    "placaresFonte": "calendário + ge.globo.com + openligadb.de"
   },
   "competicoes": {
     "brasileirao": {
@@ -18,9 +18,9 @@
         "Bragantino",
         "Bahia",
         "Santos",
+        "Vitoria",
         "Corinthians",
         "Coritiba",
-        "Vitoria",
         "Internacional",
         "Mirassol",
         "Gremio",
@@ -850,6 +850,11 @@
           "jogador": "Relacionados",
           "motivo": "notícia GE",
           "impacto": "medio"
+        },
+        {
+          "jogador": "EscalaÃ§Ã£o do Bahia contra o Botafogo",
+          "motivo": "notícia GE",
+          "impacto": "medio"
         }
       ],
       "retornando": [],
@@ -943,11 +948,6 @@
           "jogador": "Braga tem voltas de Fernando e Matheus F",
           "motivo": "notícia GE",
           "impacto": "medio"
-        },
-        {
-          "jogador": "Lucas Barbosa volta de suspensÃ£o, mas B",
-          "motivo": "notícia GE",
-          "impacto": "medio"
         }
       ],
       "retornando": [],
@@ -1002,7 +1002,7 @@
     },
     "Coritiba": {
       "brasileirao": {
-        "posicao": 10,
+        "posicao": 11,
         "pontos": 47,
         "ultimos5": [
           "E 0-0",
@@ -1215,7 +1215,7 @@
     },
     "Corinthians": {
       "brasileirao": {
-        "posicao": 9,
+        "posicao": 10,
         "pontos": 47,
         "ultimos5": [
           "E 1-1",
@@ -1251,14 +1251,9 @@
       },
       "desfalques": [
         {
-          "jogador": "Corinthians não cumpre ordem judicial de",
+          "jogador": "Memphis ou Yuri Alberto? Seedorf conside",
           "motivo": "notícia GE",
-          "impacto": "medio"
-        },
-        {
-          "jogador": "Noriega vira desfalque do Grêmio em duel",
-          "motivo": "notícia GE",
-          "impacto": "medio"
+          "impacto": "alto"
         }
       ],
       "retornando": [],
@@ -1435,8 +1430,8 @@
     },
     "Vitoria": {
       "brasileirao": {
-        "posicao": 11,
-        "pontos": 45,
+        "posicao": 9,
+        "pontos": 48,
         "ultimos5": [
           "D 0-2",
           "D 0-4 PAL",
@@ -1463,11 +1458,11 @@
           "gpg": 0.58,
           "gsg": 2.17
         },
-        "vitorias": 13,
+        "vitorias": 14,
         "empates": 6,
         "derrotas": 14,
-        "golsPro": 44,
-        "golsContra": 50
+        "golsPro": 46,
+        "golsContra": 51
       },
       "desfalques": [
         {
@@ -1672,9 +1667,9 @@
         },
         "vitorias": 13,
         "empates": 9,
-        "derrotas": 12,
-        "golsPro": 51,
-        "golsContra": 50
+        "derrotas": 13,
+        "golsPro": 52,
+        "golsContra": 52
       },
       "desfalques": [
         {
@@ -2235,7 +2230,7 @@
       },
       "desfalques": [
         {
-          "jogador": "Colidio e Saldivia sÃ£o desfalques contr",
+          "jogador": "Colidio e Saldivia sÃ£o desfalques; veja",
           "motivo": "notícia GE",
           "impacto": "medio"
         }

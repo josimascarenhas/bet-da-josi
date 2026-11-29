@@ -1,10 +1,18 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-29T06:54:17.266879-03:00",
+    "atualizadoEm": "2026-11-29T15:32:54.783127-03:00",
     "fonte": "calendário + placares ao vivo",
     "ultimosFinalizados": 30
   },
   "ultimos": [
+    {
+      "id": "br-37-Vitoria-Santos",
+      "data": "2026-11-29",
+      "comp": "brasileirao",
+      "mandante": "Vitoria",
+      "visitante": "Santos",
+      "placar": "2-1"
+    },
     {
       "id": "br-37-Botafogo-Bahia",
       "data": "2026-11-28",
@@ -236,14 +244,6 @@
       "mandante": "Gremio",
       "visitante": "Athletico-PR",
       "placar": "2-0"
-    },
-    {
-      "id": "br-33-Coritiba-Vitoria",
-      "data": "2026-10-29",
-      "comp": "brasileirao",
-      "mandante": "Coritiba",
-      "visitante": "Vitoria",
-      "placar": "4-1"
     }
   ]
 }
