@@ -1,9 +1,9 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-28T22:32:17.438850-03:00",
-    "fonte": "calendário + ge.globo.com + openligadb.de",
-    "jogos": 444,
-    "finalizadosTotal": 444
+    "atualizadoEm": "2026-11-29T06:54:17.266879-03:00",
+    "fonte": "calendário + ge.globo.com + openligadb.de + 365scores.com",
+    "jogos": 446,
+    "finalizadosTotal": 446
   },
   "jogos": {
     "br-1-Atletico-MG-Palmeiras": {
@@ -3500,14 +3500,30 @@
       "golsCasa": 1,
       "golsFora": 0,
       "data": "2026-11-28",
-      "comp": "brasileirao",
-      "fonte": "ge"
+      "comp": "brasileirao"
     },
     "br-37-Corinthians-Gremio": {
       "status": "finished",
       "placar": "1-0",
       "golsCasa": 1,
       "golsFora": 0,
+      "data": "2026-11-28",
+      "comp": "brasileirao"
+    },
+    "br-37-Botafogo-Bahia": {
+      "status": "finished",
+      "placar": "1-2",
+      "golsCasa": 1,
+      "golsFora": 2,
+      "data": "2026-11-28",
+      "comp": "brasileirao",
+      "fonte": "ge"
+    },
+    "br-37-Mirassol-Athletico-PR": {
+      "status": "finished",
+      "placar": "2-1",
+      "golsCasa": 2,
+      "golsFora": 1,
       "data": "2026-11-28",
       "comp": "brasileirao",
       "fonte": "ge"
