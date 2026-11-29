@@ -1,9 +1,9 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-28T17:28:26.419692-03:00",
-    "fonte": "calendário + openligadb.de",
-    "jogos": 442,
-    "finalizadosTotal": 442
+    "atualizadoEm": "2026-11-28T22:32:17.438850-03:00",
+    "fonte": "calendário + ge.globo.com + openligadb.de",
+    "jogos": 444,
+    "finalizadosTotal": 444
   },
   "jogos": {
     "br-1-Atletico-MG-Palmeiras": {
@@ -3493,6 +3493,24 @@
       "golsFora": 2,
       "data": "2026-11-23",
       "comp": "brasileirao"
+    },
+    "br-37-Fluminense-Cruzeiro": {
+      "status": "finished",
+      "placar": "1-0",
+      "golsCasa": 1,
+      "golsFora": 0,
+      "data": "2026-11-28",
+      "comp": "brasileirao",
+      "fonte": "ge"
+    },
+    "br-37-Corinthians-Gremio": {
+      "status": "finished",
+      "placar": "1-0",
+      "golsCasa": 1,
+      "golsFora": 0,
+      "data": "2026-11-28",
+      "comp": "brasileirao",
+      "fonte": "ge"
     },
     "eu-bundesliga-2026-08-29-RB-Leipzig-Borussia-Mgladbach": {
       "status": "finished",

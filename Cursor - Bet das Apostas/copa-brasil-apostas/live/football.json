@@ -1,10 +1,10 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-28T17:28:31-03:00",
+    "atualizadoEm": "2026-11-28T22:32:21-03:00",
     "fonte": "CBF / GE / modelo xG / calendário",
-    "jogosFinalizados": 442,
+    "jogosFinalizados": 444,
     "timesAtualizados": 118,
-    "placaresFonte": "calendário + openligadb.de"
+    "placaresFonte": "calendário + ge.globo.com + openligadb.de"
   },
   "competicoes": {
     "brasileirao": {
@@ -17,10 +17,10 @@
         "Cruzeiro",
         "Bragantino",
         "Santos",
+        "Corinthians",
         "Coritiba",
         "Bahia",
         "Vitoria",
-        "Corinthians",
         "Internacional",
         "Gremio",
         "Vasco",
@@ -555,7 +555,7 @@
     "Fluminense": {
       "brasileirao": {
         "posicao": 3,
-        "pontos": 57,
+        "pontos": 60,
         "ultimos5": [
           "E 1-1",
           "E 0-0 BAH",
@@ -582,10 +582,10 @@
           "gpg": 1.18,
           "gsg": 1.36
         },
-        "vitorias": 16,
+        "vitorias": 17,
         "empates": 9,
         "derrotas": 9,
-        "golsPro": 56,
+        "golsPro": 57,
         "golsContra": 44
       },
       "desfalques": [
@@ -700,9 +700,9 @@
         },
         "vitorias": 15,
         "empates": 6,
-        "derrotas": 11,
+        "derrotas": 12,
         "golsPro": 45,
-        "golsContra": 49
+        "golsContra": 50
       },
       "desfalques": [
         {
@@ -811,7 +811,7 @@
     },
     "Bahia": {
       "brasileirao": {
-        "posicao": 9,
+        "posicao": 10,
         "pontos": 46,
         "ultimos5": [
           "E 1-1 COR",
@@ -846,6 +846,11 @@
         "golsContra": 46
       },
       "desfalques": [
+        {
+          "jogador": "Relacionados",
+          "motivo": "notícia GE",
+          "impacto": "medio"
+        },
         {
           "jogador": "EscalaÃ§Ã£o do Bahia contra o Botafogo",
           "motivo": "notícia GE",
@@ -1002,7 +1007,7 @@
     },
     "Coritiba": {
       "brasileirao": {
-        "posicao": 8,
+        "posicao": 9,
         "pontos": 47,
         "ultimos5": [
           "E 0-0",
@@ -1215,8 +1220,8 @@
     },
     "Corinthians": {
       "brasileirao": {
-        "posicao": 11,
-        "pontos": 44,
+        "posicao": 8,
+        "pontos": 47,
         "ultimos5": [
           "E 1-1",
           "E 0-0 ATHPR",
@@ -1243,10 +1248,10 @@
           "gpg": 1.08,
           "gsg": 1.17
         },
-        "vitorias": 12,
+        "vitorias": 13,
         "empates": 8,
         "derrotas": 14,
-        "golsPro": 42,
+        "golsPro": 43,
         "golsContra": 42
       },
       "desfalques": [
@@ -1372,7 +1377,7 @@
       },
       "desfalques": [
         {
-          "jogador": "MarÃ§al Ã© suspenso por dois jogos e des",
+          "jogador": "Relacionados",
           "motivo": "notícia GE",
           "impacto": "medio"
         }
@@ -1435,7 +1440,7 @@
     },
     "Vitoria": {
       "brasileirao": {
-        "posicao": 10,
+        "posicao": 11,
         "pontos": 45,
         "ultimos5": [
           "D 0-2",
@@ -1471,7 +1476,7 @@
       },
       "desfalques": [
         {
-          "jogador": "Escalação do Vitória contra o Inter",
+          "jogador": "Escalação do Vitória contra o Santos",
           "motivo": "notícia GE",
           "impacto": "medio"
         }
@@ -1678,7 +1683,7 @@
       },
       "desfalques": [
         {
-          "jogador": "Santos trabalha para zerar o departament",
+          "jogador": "Escalação do Vitória contra o Santos",
           "motivo": "notícia GE",
           "impacto": "medio"
         }
@@ -1792,9 +1797,9 @@
         },
         "vitorias": 10,
         "empates": 8,
-        "derrotas": 15,
+        "derrotas": 16,
         "golsPro": 38,
-        "golsContra": 40
+        "golsContra": 41
       },
       "desfalques": [
         {
