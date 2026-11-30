@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-29T22:16:49.255871-03:00",
-    "fonte": "calendário + ge.globo.com + openligadb.de + 365scores.com",
+    "atualizadoEm": "2026-11-30T07:18:19.522629-03:00",
+    "fonte": "calendário + openligadb.de",
     "jogos": 451,
     "finalizadosTotal": 451
   },
@@ -3540,8 +3540,7 @@
       "golsCasa": 3,
       "golsFora": 0,
       "data": "2026-11-29",
-      "comp": "brasileirao",
-      "fonte": "ge"
+      "comp": "brasileirao"
     },
     "br-37-Atletico-MG-Vasco": {
       "status": "finished",
@@ -3549,8 +3548,7 @@
       "golsCasa": 1,
       "golsFora": 1,
       "data": "2026-11-29",
-      "comp": "brasileirao",
-      "fonte": "ge"
+      "comp": "brasileirao"
     },
     "br-37-Internacional-Bragantino": {
       "status": "finished",
@@ -3558,8 +3556,15 @@
       "golsCasa": 1,
       "golsFora": 0,
       "data": "2026-11-29",
-      "comp": "brasileirao",
-      "fonte": "ge"
+      "comp": "brasileirao"
+    },
+    "br-37-Coritiba-Flamengo": {
+      "status": "finished",
+      "placar": "2-2",
+      "golsCasa": 2,
+      "golsFora": 2,
+      "data": "2026-11-29",
+      "comp": "brasileirao"
     },
     "eu-bundesliga-2026-08-29-RB-Leipzig-Borussia-Mgladbach": {
       "status": "finished",
@@ -3614,15 +3619,6 @@
       "data": "2026-08-30",
       "comp": "bundesliga",
       "fonte": "openligadb"
-    },
-    "br-37-Coritiba-Flamengo": {
-      "status": "finished",
-      "placar": "2-2",
-      "golsCasa": 2,
-      "golsFora": 2,
-      "data": "2026-11-29",
-      "comp": "brasileirao",
-      "fonte": "365scores"
     }
   }
 }
