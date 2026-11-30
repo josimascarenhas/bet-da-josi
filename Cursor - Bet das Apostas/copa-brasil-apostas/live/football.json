@@ -1,10 +1,10 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-29T15:33:00-03:00",
+    "atualizadoEm": "2026-11-29T22:16:53-03:00",
     "fonte": "CBF / GE / modelo xG / calendário",
-    "jogosFinalizados": 447,
+    "jogosFinalizados": 451,
     "timesAtualizados": 118,
-    "placaresFonte": "calendário + ge.globo.com + openligadb.de"
+    "placaresFonte": "calendário + ge.globo.com + openligadb.de + 365scores.com"
   },
   "competicoes": {
     "brasileirao": {
@@ -19,12 +19,12 @@
         "Bahia",
         "Santos",
         "Vitoria",
-        "Corinthians",
         "Coritiba",
+        "Corinthians",
         "Internacional",
         "Mirassol",
-        "Gremio",
         "Vasco",
+        "Gremio",
         "Remo",
         "Botafogo",
         "Atletico-MG",
@@ -228,9 +228,9 @@
         },
         "vitorias": 19,
         "empates": 10,
-        "derrotas": 5,
+        "derrotas": 6,
         "golsPro": 58,
-        "golsContra": 29
+        "golsContra": 32
       },
       "desfalques": [
         {
@@ -340,7 +340,7 @@
     "Flamengo": {
       "brasileirao": {
         "posicao": 2,
-        "pontos": 63,
+        "pontos": 64,
         "ultimos5": [
           "E 1-1 SAOPA",
           "E 1-1",
@@ -368,14 +368,14 @@
           "gsg": 1.0
         },
         "vitorias": 19,
-        "empates": 6,
+        "empates": 7,
         "derrotas": 8,
-        "golsPro": 67,
-        "golsContra": 39
+        "golsPro": 69,
+        "golsContra": 41
       },
       "desfalques": [
         {
-          "jogador": "BH e LÃ©o Pereira estÃ£o fora do jogo; v",
+          "jogador": "Bruno Henrique e LÃ©o Pereira estÃ£o for",
           "motivo": "notícia GE",
           "impacto": "medio"
         }
@@ -850,11 +850,6 @@
           "jogador": "Relacionados",
           "motivo": "notícia GE",
           "impacto": "medio"
-        },
-        {
-          "jogador": "EscalaÃ§Ã£o do Bahia contra o Botafogo",
-          "motivo": "notícia GE",
-          "impacto": "medio"
         }
       ],
       "retornando": [],
@@ -939,9 +934,9 @@
         },
         "vitorias": 14,
         "empates": 8,
-        "derrotas": 10,
+        "derrotas": 11,
         "golsPro": 37,
-        "golsContra": 33
+        "golsContra": 34
       },
       "desfalques": [
         {
@@ -1002,8 +997,8 @@
     },
     "Coritiba": {
       "brasileirao": {
-        "posicao": 11,
-        "pontos": 47,
+        "posicao": 10,
+        "pontos": 48,
         "ultimos5": [
           "E 0-0",
           "D 0-1 CRU",
@@ -1031,10 +1026,10 @@
           "gsg": 1.42
         },
         "vitorias": 13,
-        "empates": 8,
+        "empates": 9,
         "derrotas": 13,
-        "golsPro": 42,
-        "golsContra": 47
+        "golsPro": 44,
+        "golsContra": 49
       },
       "desfalques": [
         {
@@ -1096,7 +1091,7 @@
     "Atletico-MG": {
       "brasileirao": {
         "posicao": 18,
-        "pontos": 33,
+        "pontos": 34,
         "ultimos5": [
           "E 1-1 BAH",
           "V 2-1",
@@ -1124,10 +1119,10 @@
           "gsg": 1.08
         },
         "vitorias": 9,
-        "empates": 6,
+        "empates": 7,
         "derrotas": 8,
-        "golsPro": 30,
-        "golsContra": 27
+        "golsPro": 31,
+        "golsContra": 28
       },
       "desfalques": [
         {
@@ -1215,7 +1210,7 @@
     },
     "Corinthians": {
       "brasileirao": {
-        "posicao": 10,
+        "posicao": 11,
         "pontos": 47,
         "ultimos5": [
           "E 1-1",
@@ -1757,7 +1752,7 @@
     },
     "Gremio": {
       "brasileirao": {
-        "posicao": 14,
+        "posicao": 15,
         "pontos": 38,
         "ultimos5": [
           "D 1-2",
@@ -1872,7 +1867,7 @@
     "Internacional": {
       "brasileirao": {
         "posicao": 12,
-        "pontos": 41,
+        "pontos": 44,
         "ultimos5": [
           "D 0-2",
           "E 1-1 FLA",
@@ -1899,10 +1894,10 @@
           "gpg": 0.91,
           "gsg": 1.36
         },
-        "vitorias": 10,
+        "vitorias": 11,
         "empates": 11,
         "derrotas": 14,
-        "golsPro": 43,
+        "golsPro": 44,
         "golsContra": 47
       },
       "desfalques": [
@@ -2194,8 +2189,8 @@
     },
     "Vasco": {
       "brasileirao": {
-        "posicao": 15,
-        "pontos": 38,
+        "posicao": 14,
+        "pontos": 39,
         "ultimos5": [
           "D 0-1",
           "E 1-1 MIR",
@@ -2223,14 +2218,14 @@
           "gsg": 1.91
         },
         "vitorias": 10,
-        "empates": 8,
+        "empates": 9,
         "derrotas": 16,
-        "golsPro": 39,
-        "golsContra": 51
+        "golsPro": 40,
+        "golsContra": 52
       },
       "desfalques": [
         {
-          "jogador": "Colidio e Saldivia sÃ£o desfalques; veja",
+          "jogador": "Colidio e Saldivia sÃ£o desfalques no Va",
           "motivo": "notícia GE",
           "impacto": "medio"
         }
@@ -2309,7 +2304,7 @@
     "Chapecoense": {
       "brasileirao": {
         "posicao": 19,
-        "pontos": 28,
+        "pontos": 31,
         "ultimos5": [
           "D 0-4 FLA",
           "E 2-2",
@@ -2336,10 +2331,10 @@
           "gpg": 0.55,
           "gsg": 1.64
         },
-        "vitorias": 6,
+        "vitorias": 7,
         "empates": 10,
         "derrotas": 18,
-        "golsPro": 39,
+        "golsPro": 42,
         "golsContra": 64
       },
       "desfalques": [

@@ -1,9 +1,9 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-29T15:32:54.783127-03:00",
-    "fonte": "calendário + ge.globo.com + openligadb.de",
-    "jogos": 447,
-    "finalizadosTotal": 447
+    "atualizadoEm": "2026-11-29T22:16:49.255871-03:00",
+    "fonte": "calendário + ge.globo.com + openligadb.de + 365scores.com",
+    "jogos": 451,
+    "finalizadosTotal": 451
   },
   "jogos": {
     "br-1-Atletico-MG-Palmeiras": {
@@ -3532,6 +3532,32 @@
       "golsCasa": 2,
       "golsFora": 1,
       "data": "2026-11-29",
+      "comp": "brasileirao"
+    },
+    "br-37-Chapecoense-Palmeiras": {
+      "status": "finished",
+      "placar": "3-0",
+      "golsCasa": 3,
+      "golsFora": 0,
+      "data": "2026-11-29",
+      "comp": "brasileirao",
+      "fonte": "ge"
+    },
+    "br-37-Atletico-MG-Vasco": {
+      "status": "finished",
+      "placar": "1-1",
+      "golsCasa": 1,
+      "golsFora": 1,
+      "data": "2026-11-29",
+      "comp": "brasileirao",
+      "fonte": "ge"
+    },
+    "br-37-Internacional-Bragantino": {
+      "status": "finished",
+      "placar": "1-0",
+      "golsCasa": 1,
+      "golsFora": 0,
+      "data": "2026-11-29",
       "comp": "brasileirao",
       "fonte": "ge"
     },
@@ -3588,6 +3614,15 @@
       "data": "2026-08-30",
       "comp": "bundesliga",
       "fonte": "openligadb"
+    },
+    "br-37-Coritiba-Flamengo": {
+      "status": "finished",
+      "placar": "2-2",
+      "golsCasa": 2,
+      "golsFora": 2,
+      "data": "2026-11-29",
+      "comp": "brasileirao",
+      "fonte": "365scores"
     }
   }
 }

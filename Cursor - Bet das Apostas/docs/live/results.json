@@ -1,6 +1,6 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-29T15:32:54.783127-03:00",
+    "atualizadoEm": "2026-11-29T22:16:49.255871-03:00",
     "fonte": "calendário + placares ao vivo",
     "ultimosFinalizados": 30
   },
@@ -12,6 +12,38 @@
       "mandante": "Vitoria",
       "visitante": "Santos",
       "placar": "2-1"
+    },
+    {
+      "id": "br-37-Chapecoense-Palmeiras",
+      "data": "2026-11-29",
+      "comp": "brasileirao",
+      "mandante": "Chapecoense",
+      "visitante": "Palmeiras",
+      "placar": "3-0"
+    },
+    {
+      "id": "br-37-Atletico-MG-Vasco",
+      "data": "2026-11-29",
+      "comp": "brasileirao",
+      "mandante": "Atletico-MG",
+      "visitante": "Vasco",
+      "placar": "1-1"
+    },
+    {
+      "id": "br-37-Internacional-Bragantino",
+      "data": "2026-11-29",
+      "comp": "brasileirao",
+      "mandante": "Internacional",
+      "visitante": "Bragantino",
+      "placar": "1-0"
+    },
+    {
+      "id": "br-37-Coritiba-Flamengo",
+      "data": "2026-11-29",
+      "comp": "brasileirao",
+      "mandante": "Coritiba",
+      "visitante": "Flamengo",
+      "placar": "2-2"
     },
     {
       "id": "br-37-Botafogo-Bahia",
@@ -212,38 +244,6 @@
       "mandante": "Flamengo",
       "visitante": "Gremio",
       "placar": "1-0"
-    },
-    {
-      "id": "br-34-Palmeiras-Remo",
-      "data": "2026-11-04",
-      "comp": "brasileirao",
-      "mandante": "Palmeiras",
-      "visitante": "Remo",
-      "placar": "3-1"
-    },
-    {
-      "id": "br-34-Bragantino-Santos",
-      "data": "2026-11-04",
-      "comp": "brasileirao",
-      "mandante": "Bragantino",
-      "visitante": "Santos",
-      "placar": "2-1"
-    },
-    {
-      "id": "br-33-Remo-Botafogo",
-      "data": "2026-10-29",
-      "comp": "brasileirao",
-      "mandante": "Remo",
-      "visitante": "Botafogo",
-      "placar": "2-0"
-    },
-    {
-      "id": "br-33-Gremio-Athletico-PR",
-      "data": "2026-10-29",
-      "comp": "brasileirao",
-      "mandante": "Gremio",
-      "visitante": "Athletico-PR",
-      "placar": "2-0"
     }
   ]
 }
