@@ -1,6 +1,6 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-01T11:34:50-03:00",
+    "atualizadoEm": "2026-12-02T09:54:27-03:00",
     "fonte": "CBF / GE / modelo xG / calendário",
     "jogosFinalizados": 451,
     "timesAtualizados": 118,
@@ -1246,7 +1246,7 @@
       },
       "desfalques": [
         {
-          "jogador": "Escalação",
+          "jogador": "Angileri tem edema muscular e vira desfa",
           "motivo": "notícia GE",
           "impacto": "medio"
         }
@@ -1788,9 +1788,9 @@
       },
       "desfalques": [
         {
-          "jogador": "Noriega vira desfalque em duelo direto c",
+          "jogador": "EscalaÃ§Ã£o",
           "motivo": "notícia GE",
-          "impacto": "medio"
+          "impacto": "alto"
         }
       ],
       "retornando": [],
@@ -1902,7 +1902,7 @@
       },
       "desfalques": [
         {
-          "jogador": "EscalaÃ§Ã£o do Inter",
+          "jogador": "Imprensa internacional repercute caso de",
           "motivo": "notícia GE",
           "impacto": "medio"
         }
