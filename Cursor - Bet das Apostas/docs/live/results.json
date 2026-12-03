@@ -1,10 +1,74 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-02T09:54:15.769955-03:00",
+    "atualizadoEm": "2026-12-03T12:38:22.425526-03:00",
     "fonte": "calendário + placares ao vivo",
     "ultimosFinalizados": 30
   },
   "ultimos": [
+    {
+      "id": "br-38-Flamengo-Chapecoense",
+      "data": "2026-12-02",
+      "comp": "brasileirao",
+      "mandante": "Flamengo",
+      "visitante": "Chapecoense",
+      "placar": "0-0"
+    },
+    {
+      "id": "br-38-Remo-Corinthians",
+      "data": "2026-12-02",
+      "comp": "brasileirao",
+      "mandante": "Remo",
+      "visitante": "Corinthians",
+      "placar": "0-3"
+    },
+    {
+      "id": "br-38-Vasco-Vitoria",
+      "data": "2026-12-02",
+      "comp": "brasileirao",
+      "mandante": "Vasco",
+      "visitante": "Vitoria",
+      "placar": "3-0"
+    },
+    {
+      "id": "br-38-Palmeiras-Coritiba",
+      "data": "2026-12-02",
+      "comp": "brasileirao",
+      "mandante": "Palmeiras",
+      "visitante": "Coritiba",
+      "placar": "1-1"
+    },
+    {
+      "id": "br-38-Santos-Botafogo",
+      "data": "2026-12-02",
+      "comp": "brasileirao",
+      "mandante": "Santos",
+      "visitante": "Botafogo",
+      "placar": "4-0"
+    },
+    {
+      "id": "br-38-Bragantino-Fluminense",
+      "data": "2026-12-02",
+      "comp": "brasileirao",
+      "mandante": "Bragantino",
+      "visitante": "Fluminense",
+      "placar": "2-1"
+    },
+    {
+      "id": "br-38-Cruzeiro-Internacional",
+      "data": "2026-12-02",
+      "comp": "brasileirao",
+      "mandante": "Cruzeiro",
+      "visitante": "Internacional",
+      "placar": "3-2"
+    },
+    {
+      "id": "br-38-Gremio-Mirassol",
+      "data": "2026-12-02",
+      "comp": "brasileirao",
+      "mandante": "Gremio",
+      "visitante": "Mirassol",
+      "placar": "1-0"
+    },
     {
       "id": "br-37-Vitoria-Santos",
       "data": "2026-11-29",
@@ -180,70 +244,6 @@
       "mandante": "Flamengo",
       "visitante": "Athletico-PR",
       "placar": "2-1"
-    },
-    {
-      "id": "br-35-Vasco-Internacional",
-      "data": "2026-11-18",
-      "comp": "brasileirao",
-      "mandante": "Vasco",
-      "visitante": "Internacional",
-      "placar": "2-0"
-    },
-    {
-      "id": "br-35-Corinthians-Botafogo",
-      "data": "2026-11-18",
-      "comp": "brasileirao",
-      "mandante": "Corinthians",
-      "visitante": "Botafogo",
-      "placar": "4-0"
-    },
-    {
-      "id": "br-34-Vitoria-Fluminense",
-      "data": "2026-11-05",
-      "comp": "brasileirao",
-      "mandante": "Vitoria",
-      "visitante": "Fluminense",
-      "placar": "2-1"
-    },
-    {
-      "id": "br-34-Chapecoense-Mirassol",
-      "data": "2026-11-05",
-      "comp": "brasileirao",
-      "mandante": "Chapecoense",
-      "visitante": "Mirassol",
-      "placar": "2-0"
-    },
-    {
-      "id": "br-34-Cruzeiro-Bahia",
-      "data": "2026-11-05",
-      "comp": "brasileirao",
-      "mandante": "Cruzeiro",
-      "visitante": "Bahia",
-      "placar": "3-2"
-    },
-    {
-      "id": "br-34-Internacional-Coritiba",
-      "data": "2026-11-05",
-      "comp": "brasileirao",
-      "mandante": "Internacional",
-      "visitante": "Coritiba",
-      "placar": "1-0"
-    },
-    {
-      "id": "br-34-Athletico-PR-Vasco",
-      "data": "2026-11-05",
-      "comp": "brasileirao",
-      "mandante": "Athletico-PR",
-      "visitante": "Vasco",
-      "placar": "3-1"
-    },
-    {
-      "id": "br-34-Flamengo-Gremio",
-      "data": "2026-11-04",
-      "comp": "brasileirao",
-      "mandante": "Flamengo",
-      "visitante": "Gremio",
-      "placar": "1-0"
     }
   ]
 }
