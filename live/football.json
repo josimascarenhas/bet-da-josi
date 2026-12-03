@@ -1,10 +1,10 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-02T09:54:27-03:00",
+    "atualizadoEm": "2026-12-03T12:38:27-03:00",
     "fonte": "CBF / GE / modelo xG / calendário",
-    "jogosFinalizados": 451,
+    "jogosFinalizados": 459,
     "timesAtualizados": 118,
-    "placaresFonte": "calendário + openligadb.de"
+    "placaresFonte": "calendário + openligadb.de + 365scores.com"
   },
   "competicoes": {
     "brasileirao": {
@@ -16,15 +16,15 @@
         "Athletico-PR",
         "Cruzeiro",
         "Bragantino",
-        "Bahia",
         "Santos",
-        "Vitoria",
-        "Coritiba",
         "Corinthians",
+        "Bahia",
+        "Coritiba",
+        "Vitoria",
         "Internacional",
-        "Mirassol",
         "Vasco",
         "Gremio",
+        "Mirassol",
         "Remo",
         "Botafogo",
         "Atletico-MG",
@@ -199,7 +199,7 @@
     "Palmeiras": {
       "brasileirao": {
         "posicao": 1,
-        "pontos": 67,
+        "pontos": 68,
         "ultimos5": [
           "D 1-2 ATLMG",
           "V 4-0",
@@ -227,10 +227,10 @@
           "gsg": 0.92
         },
         "vitorias": 19,
-        "empates": 10,
+        "empates": 11,
         "derrotas": 6,
-        "golsPro": 58,
-        "golsContra": 32
+        "golsPro": 59,
+        "golsContra": 33
       },
       "desfalques": [
         {
@@ -340,7 +340,7 @@
     "Flamengo": {
       "brasileirao": {
         "posicao": 2,
-        "pontos": 64,
+        "pontos": 65,
         "ultimos5": [
           "E 1-1 SAOPA",
           "E 1-1",
@@ -368,7 +368,7 @@
           "gsg": 1.0
         },
         "vitorias": 19,
-        "empates": 7,
+        "empates": 8,
         "derrotas": 8,
         "golsPro": 69,
         "golsContra": 41
@@ -584,9 +584,9 @@
         },
         "vitorias": 17,
         "empates": 9,
-        "derrotas": 9,
-        "golsPro": 57,
-        "golsContra": 44
+        "derrotas": 10,
+        "golsPro": 58,
+        "golsContra": 46
       },
       "desfalques": [
         {
@@ -671,7 +671,7 @@
     "Cruzeiro": {
       "brasileirao": {
         "posicao": 5,
-        "pontos": 51,
+        "pontos": 54,
         "ultimos5": [
           "D 0-1 BOT",
           "V 1-0",
@@ -698,11 +698,11 @@
           "gpg": 1.18,
           "gsg": 1.64
         },
-        "vitorias": 15,
+        "vitorias": 16,
         "empates": 6,
         "derrotas": 12,
-        "golsPro": 45,
-        "golsContra": 50
+        "golsPro": 48,
+        "golsContra": 52
       },
       "desfalques": [
         {
@@ -811,7 +811,7 @@
     },
     "Bahia": {
       "brasileirao": {
-        "posicao": 7,
+        "posicao": 9,
         "pontos": 49,
         "ultimos5": [
           "E 1-1 COR",
@@ -905,7 +905,7 @@
     "Bragantino": {
       "brasileirao": {
         "posicao": 6,
-        "pontos": 50,
+        "pontos": 53,
         "ultimos5": [
           "E 1-1",
           "E 0-0 COR",
@@ -932,11 +932,11 @@
           "gpg": 1.0,
           "gsg": 1.09
         },
-        "vitorias": 14,
+        "vitorias": 15,
         "empates": 8,
         "derrotas": 11,
-        "golsPro": 37,
-        "golsContra": 34
+        "golsPro": 39,
+        "golsContra": 35
       },
       "desfalques": [
         {
@@ -998,7 +998,7 @@
     "Coritiba": {
       "brasileirao": {
         "posicao": 10,
-        "pontos": 48,
+        "pontos": 49,
         "ultimos5": [
           "E 0-0",
           "D 0-1 CRU",
@@ -1026,10 +1026,10 @@
           "gsg": 1.42
         },
         "vitorias": 13,
-        "empates": 9,
+        "empates": 10,
         "derrotas": 13,
-        "golsPro": 44,
-        "golsContra": 49
+        "golsPro": 45,
+        "golsContra": 50
       },
       "desfalques": [
         {
@@ -1210,8 +1210,8 @@
     },
     "Corinthians": {
       "brasileirao": {
-        "posicao": 11,
-        "pontos": 47,
+        "posicao": 8,
+        "pontos": 50,
         "ultimos5": [
           "E 1-1",
           "E 0-0 ATHPR",
@@ -1238,10 +1238,10 @@
           "gpg": 1.08,
           "gsg": 1.17
         },
-        "vitorias": 13,
+        "vitorias": 14,
         "empates": 8,
         "derrotas": 14,
-        "golsPro": 43,
+        "golsPro": 46,
         "golsContra": 42
       },
       "desfalques": [
@@ -1356,9 +1356,9 @@
         },
         "vitorias": 9,
         "empates": 10,
-        "derrotas": 15,
+        "derrotas": 16,
         "golsPro": 43,
-        "golsContra": 57
+        "golsContra": 61
       },
       "desfalques": [
         {
@@ -1425,7 +1425,7 @@
     },
     "Vitoria": {
       "brasileirao": {
-        "posicao": 9,
+        "posicao": 11,
         "pontos": 48,
         "ultimos5": [
           "D 0-2",
@@ -1455,9 +1455,9 @@
         },
         "vitorias": 14,
         "empates": 6,
-        "derrotas": 14,
+        "derrotas": 15,
         "golsPro": 46,
-        "golsContra": 51
+        "golsContra": 54
       },
       "desfalques": [
         {
@@ -1632,8 +1632,8 @@
     },
     "Santos": {
       "brasileirao": {
-        "posicao": 8,
-        "pontos": 48,
+        "posicao": 7,
+        "pontos": 51,
         "ultimos5": [
           "D 1-2",
           "E 2-2 CHA",
@@ -1660,10 +1660,10 @@
           "gpg": 1.5,
           "gsg": 1.9
         },
-        "vitorias": 13,
+        "vitorias": 14,
         "empates": 9,
         "derrotas": 13,
-        "golsPro": 52,
+        "golsPro": 56,
         "golsContra": 52
       },
       "desfalques": [
@@ -1752,8 +1752,8 @@
     },
     "Gremio": {
       "brasileirao": {
-        "posicao": 15,
-        "pontos": 38,
+        "posicao": 14,
+        "pontos": 41,
         "ultimos5": [
           "D 1-2",
           "E 1-1 FLU",
@@ -1780,10 +1780,10 @@
           "gpg": 0.5,
           "gsg": 1.5
         },
-        "vitorias": 10,
+        "vitorias": 11,
         "empates": 8,
         "derrotas": 16,
-        "golsPro": 38,
+        "golsPro": 39,
         "golsContra": 41
       },
       "desfalques": [
@@ -1896,9 +1896,9 @@
         },
         "vitorias": 11,
         "empates": 11,
-        "derrotas": 14,
-        "golsPro": 44,
-        "golsContra": 47
+        "derrotas": 15,
+        "golsPro": 46,
+        "golsContra": 50
       },
       "desfalques": [
         {
@@ -1986,7 +1986,7 @@
     },
     "Mirassol": {
       "brasileirao": {
-        "posicao": 13,
+        "posicao": 15,
         "pontos": 39,
         "ultimos5": [
           "E 1-1",
@@ -2016,9 +2016,9 @@
         },
         "vitorias": 10,
         "empates": 9,
-        "derrotas": 15,
+        "derrotas": 16,
         "golsPro": 40,
-        "golsContra": 49
+        "golsContra": 50
       },
       "desfalques": [
         {
@@ -2049,8 +2049,8 @@
         "xGSporJogo": 1.11
       },
       "libertadores": {
-        "xGporJogo": 1.34,
-        "xGSporJogo": 1.16,
+        "xGporJogo": 0.33,
+        "xGSporJogo": 0.33,
         "escanteiosPorJogo": 5.5,
         "cartoesPorJogo": 2.6,
         "jogos": 1,
@@ -2126,9 +2126,9 @@
         },
         "vitorias": 9,
         "empates": 10,
-        "derrotas": 15,
+        "derrotas": 16,
         "golsPro": 46,
-        "golsContra": 53
+        "golsContra": 56
       },
       "desfalques": [
         {
@@ -2189,8 +2189,8 @@
     },
     "Vasco": {
       "brasileirao": {
-        "posicao": 14,
-        "pontos": 39,
+        "posicao": 13,
+        "pontos": 42,
         "ultimos5": [
           "D 0-1",
           "E 1-1 MIR",
@@ -2217,10 +2217,10 @@
           "gpg": 1.0,
           "gsg": 1.91
         },
-        "vitorias": 10,
+        "vitorias": 11,
         "empates": 9,
         "derrotas": 16,
-        "golsPro": 40,
+        "golsPro": 43,
         "golsContra": 52
       },
       "desfalques": [
@@ -2304,7 +2304,7 @@
     "Chapecoense": {
       "brasileirao": {
         "posicao": 19,
-        "pontos": 31,
+        "pontos": 32,
         "ultimos5": [
           "D 0-4 FLA",
           "E 2-2",
@@ -2332,7 +2332,7 @@
           "gsg": 1.64
         },
         "vitorias": 7,
-        "empates": 10,
+        "empates": 11,
         "derrotas": 18,
         "golsPro": 42,
         "golsContra": 64
