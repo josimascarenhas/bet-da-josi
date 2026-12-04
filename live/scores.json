@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-03T12:38:22.425526-03:00",
-    "fonte": "calendário + openligadb.de + 365scores.com",
+    "atualizadoEm": "2026-12-04T14:45:11.112797-03:00",
+    "fonte": "calendário + openligadb.de",
     "jogos": 459,
     "finalizadosTotal": 459
   },
@@ -3566,6 +3566,70 @@
       "data": "2026-11-29",
       "comp": "brasileirao"
     },
+    "br-38-Flamengo-Chapecoense": {
+      "status": "finished",
+      "placar": "0-0",
+      "golsCasa": 0,
+      "golsFora": 0,
+      "data": "2026-12-02",
+      "comp": "brasileirao"
+    },
+    "br-38-Remo-Corinthians": {
+      "status": "finished",
+      "placar": "0-3",
+      "golsCasa": 0,
+      "golsFora": 3,
+      "data": "2026-12-02",
+      "comp": "brasileirao"
+    },
+    "br-38-Vasco-Vitoria": {
+      "status": "finished",
+      "placar": "3-0",
+      "golsCasa": 3,
+      "golsFora": 0,
+      "data": "2026-12-02",
+      "comp": "brasileirao"
+    },
+    "br-38-Palmeiras-Coritiba": {
+      "status": "finished",
+      "placar": "1-1",
+      "golsCasa": 1,
+      "golsFora": 1,
+      "data": "2026-12-02",
+      "comp": "brasileirao"
+    },
+    "br-38-Santos-Botafogo": {
+      "status": "finished",
+      "placar": "4-0",
+      "golsCasa": 4,
+      "golsFora": 0,
+      "data": "2026-12-02",
+      "comp": "brasileirao"
+    },
+    "br-38-Bragantino-Fluminense": {
+      "status": "finished",
+      "placar": "2-1",
+      "golsCasa": 2,
+      "golsFora": 1,
+      "data": "2026-12-02",
+      "comp": "brasileirao"
+    },
+    "br-38-Cruzeiro-Internacional": {
+      "status": "finished",
+      "placar": "3-2",
+      "golsCasa": 3,
+      "golsFora": 2,
+      "data": "2026-12-02",
+      "comp": "brasileirao"
+    },
+    "br-38-Gremio-Mirassol": {
+      "status": "finished",
+      "placar": "1-0",
+      "golsCasa": 1,
+      "golsFora": 0,
+      "data": "2026-12-02",
+      "comp": "brasileirao"
+    },
     "eu-bundesliga-2026-08-29-RB-Leipzig-Borussia-Mgladbach": {
       "status": "finished",
       "placar": "3-0",
@@ -3619,78 +3683,6 @@
       "data": "2026-08-30",
       "comp": "bundesliga",
       "fonte": "openligadb"
-    },
-    "br-38-Flamengo-Chapecoense": {
-      "status": "finished",
-      "placar": "0-0",
-      "golsCasa": 0,
-      "golsFora": 0,
-      "data": "2026-12-02",
-      "comp": "brasileirao",
-      "fonte": "365scores"
-    },
-    "br-38-Remo-Corinthians": {
-      "status": "finished",
-      "placar": "0-3",
-      "golsCasa": 0,
-      "golsFora": 3,
-      "data": "2026-12-02",
-      "comp": "brasileirao",
-      "fonte": "365scores"
-    },
-    "br-38-Vasco-Vitoria": {
-      "status": "finished",
-      "placar": "3-0",
-      "golsCasa": 3,
-      "golsFora": 0,
-      "data": "2026-12-02",
-      "comp": "brasileirao",
-      "fonte": "365scores"
-    },
-    "br-38-Palmeiras-Coritiba": {
-      "status": "finished",
-      "placar": "1-1",
-      "golsCasa": 1,
-      "golsFora": 1,
-      "data": "2026-12-02",
-      "comp": "brasileirao",
-      "fonte": "365scores"
-    },
-    "br-38-Santos-Botafogo": {
-      "status": "finished",
-      "placar": "4-0",
-      "golsCasa": 4,
-      "golsFora": 0,
-      "data": "2026-12-02",
-      "comp": "brasileirao",
-      "fonte": "365scores"
-    },
-    "br-38-Bragantino-Fluminense": {
-      "status": "finished",
-      "placar": "2-1",
-      "golsCasa": 2,
-      "golsFora": 1,
-      "data": "2026-12-02",
-      "comp": "brasileirao",
-      "fonte": "365scores"
-    },
-    "br-38-Cruzeiro-Internacional": {
-      "status": "finished",
-      "placar": "3-2",
-      "golsCasa": 3,
-      "golsFora": 2,
-      "data": "2026-12-02",
-      "comp": "brasileirao",
-      "fonte": "365scores"
-    },
-    "br-38-Gremio-Mirassol": {
-      "status": "finished",
-      "placar": "1-0",
-      "golsCasa": 1,
-      "golsFora": 0,
-      "data": "2026-12-02",
-      "comp": "brasileirao",
-      "fonte": "365scores"
     }
   }
 }
