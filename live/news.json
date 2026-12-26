@@ -1,11 +1,27 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-25T21:27:24.561913+00:00",
+    "atualizadoEm": "2026-12-26T01:31:25.880813+00:00",
     "fonte": "ge.globo.com",
     "fonteUrl": "https://ge.globo.com/"
   },
   "futebol": {
     "geral": [
+      {
+        "titulo": "Sócio da Alliance projeta SAF do Comercial constituída em janeiro",
+        "resumo": "",
+        "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/25/socio-da-alliance-projeta-saf-do-comercial-constituida-em-janeiro.ghtml",
+        "imagem": "",
+        "data": "2026-12-25T22:18:07+00:00",
+        "dataFmt": "25/12/2026 22:18"
+      },
+      {
+        "titulo": "Veja o desempenho dos clubes do Campeonato Piauiense 2027 em amistosos nesta pré-temporada",
+        "resumo": "",
+        "url": "https://ge.globo.com/pi/futebol/campeonato-piauiense/noticia/2026/12/25/veja-o-desempenho-dos-clubes-do-campeonato-piauiense-2027-em-amistosos-nesta-pre-temporada.ghtml",
+        "imagem": "",
+        "data": "2026-12-25T21:50:37+00:00",
+        "dataFmt": "25/12/2026 21:50"
+      },
       {
         "titulo": "Então é Natal: veja opções de presente que animariam Luizinho Lopes",
         "resumo": "",
@@ -149,22 +165,6 @@
         "imagem": "",
         "data": "2026-12-25T18:06:16+00:00",
         "dataFmt": "25/12/2026 18:06"
-      },
-      {
-        "titulo": "Atlético-PI confirma renovação de contrato de atletas para a temporada de 2027",
-        "resumo": "",
-        "url": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/25/atletico-pi-confirma-renovacao-de-contrato-de-atletas-para-a-temporada-de-2027.ghtml",
-        "imagem": "",
-        "data": "2026-12-25T17:51:04+00:00",
-        "dataFmt": "25/12/2026 17:51"
-      },
-      {
-        "titulo": "Izabelense e Capitão Poço se enfrentam em amistoso de preparação para o Parazão 2027",
-        "resumo": "",
-        "url": "https://ge.globo.com/pa/futebol/noticia/2026/12/25/izabelense-e-capitao-poco-se-enfrentam-em-amistoso-de-preparacao-para-o-parazao-2027.ghtml",
-        "imagem": "",
-        "data": "2026-12-25T17:42:03+00:00",
-        "dataFmt": "25/12/2026 17:42"
       }
     ],
     "times": {
@@ -292,6 +292,14 @@
           "dataFmt": "25/12/2026 07:00"
         },
         {
+          "titulo": "ContrataÃ§Ãµes do Fla: veja quem chega, quem fica e quem vai embora",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/04/contratacoes-do-flamengo-para-2027-veja-quem-chega-quem-fica-e-quem-vai-embora.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "04/12/2026"
+        },
+        {
           "titulo": "De la Cruz completa trÃªs anos no Fla em meio a questionamentos",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/24/de-la-cruz-completa-tres-anos-de-flamengo-em-meio-a-debate-sobre-saida-e-esperanca-com-papa.ghtml",
@@ -314,14 +322,6 @@
           "imagem": "",
           "data": "",
           "dataFmt": "23/12/2026"
-        },
-        {
-          "titulo": "ContrataÃ§Ãµes do Fla: veja quem chega, quem fica e quem vai embora",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/04/contratacoes-do-flamengo-para-2027-veja-quem-chega-quem-fica-e-quem-vai-embora.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "04/12/2026"
         },
         {
           "titulo": "Andrew define ano como mÃ¡gico e comemora: \"Conquista familiar e pessoal\"",
@@ -464,12 +464,12 @@
           "dataFmt": "25/12/2026 07:00"
         },
         {
-          "titulo": "Time que foi o lanterna da 5ª divisão de SP anuncia atacante Walter, ex-Fluminense e Inter",
+          "titulo": "ContrataÃ§Ãµes do Flu para 2027: veja quem chega, quem fica e quem vai embora",
           "resumo": "",
-          "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/catanduvense/noticia/2026/12/25/time-que-foi-o-lanterna-da-5a-divisao-de-sp-anuncia-atacante-walter-ex-fluminense-e-inter.ghtml",
+          "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/04/contratacoes-do-fluminense-para-2027-veja-quem-chega-quem-fica-e-quem-vai-embora.ghtml",
           "imagem": "",
-          "data": "2026-12-25T04:25:27+00:00",
-          "dataFmt": "25/12/2026 04:25"
+          "data": "",
+          "dataFmt": "04/12/2026"
         },
         {
           "titulo": "VitÃ³ria tambÃ©m tem interesse no lateral da equipe tricolor",
@@ -494,14 +494,6 @@
           "imagem": "",
           "data": "",
           "dataFmt": "24/12/2026"
-        },
-        {
-          "titulo": "ContrataÃ§Ãµes do Flu para 2027: veja quem chega, quem fica e quem vai embora",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/04/contratacoes-do-fluminense-para-2027-veja-quem-chega-quem-fica-e-quem-vai-embora.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "04/12/2026"
         },
         {
           "titulo": "Ataque do Flu teve a maior participaÃ§Ã£o nos gols da equipe entre os times da SÃ©rie A",
@@ -531,6 +523,14 @@
           "titulo": "MarcÃ£o comenta polÃªmica entre Cano e Thiago Silva sobre Ã¡udio enviado errado",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/22/marcao-comenta-polemica-entre-cano-e-thiago-silva-sobre-audio-enviado-por-engano-resolvemos-olho-no-olho.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "22/12/2026"
+        },
+        {
+          "titulo": "Fluminense abre votaÃ§Ã£o para escolher Ã­dolos que serÃ£o homenageados no museu do clube",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/22/fluminense-abre-votacao-para-escolher-idolos-que-serao-homenageados-no-museu-do-clube.ghtml",
           "imagem": "",
           "data": "",
           "dataFmt": "22/12/2026"
@@ -956,14 +956,6 @@
           "dataFmt": "25/12/2026 07:00"
         },
         {
-          "titulo": "Menino com doença rara conhece elenco do Corinthians e emociona Garro com agradecimento",
-          "resumo": "",
-          "url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/24/menino-com-doenca-rara-conhece-elenco-do-corinthians-e-emociona-garro-com-agradecimento.ghtml",
-          "imagem": "",
-          "data": "2026-12-24T22:00:49+00:00",
-          "dataFmt": "24/12/2026 22:00"
-        },
-        {
           "titulo": "Corinthians recebe R$ 40 milhÃµes da XP e paga algumas dÃ­vidas; veja lista",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/corinthians-recebe-r-40-milhoes-da-xp-e-paga-parcelas-de-acordo-com-a-uniao-salarios-e-13o.ghtml",
@@ -1034,6 +1026,14 @@
           "imagem": "",
           "data": "",
           "dataFmt": "22/12/2026"
+        },
+        {
+          "titulo": "Time da Turquia entra na disputa para contratar Gui NegÃ£o",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/time-da-turquia-entra-na-disputa-para-contratar-o-atacante-gui-negao-do-corinthians.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "23/12/2026"
         }
       ],
       "Botafogo": [
@@ -1078,12 +1078,20 @@
           "dataFmt": "25/12/2026 07:00"
         },
         {
+          "titulo": "ContrataÃ§Ãµes do Botafogo para 2027: veja quem chega, quem fica e quem vai embora",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/04/contratacoes-do-botafogo-para-2027-veja-quem-chega-quem-fica-e-quem-vai-embora.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "04/12/2026"
+        },
+        {
           "titulo": "Botafogo tem interesse em Blondel, lateral do Boca Juniors",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/botafogo-tem-interesse-em-blondel-lateral-do-boca-juniors.ghtml",
           "imagem": "",
-          "data": "2026-12-25T00:07:20+00:00",
-          "dataFmt": "25/12/2026 00:07"
+          "data": "",
+          "dataFmt": "24/12/2026"
         },
         {
           "titulo": "Bota tem propostas por Danilo, que mantÃ©m o Palmeiras como prioridade",
@@ -1092,14 +1100,6 @@
           "imagem": "",
           "data": "",
           "dataFmt": "24/12/2026"
-        },
-        {
-          "titulo": "ContrataÃ§Ãµes do Botafogo para 2027: veja quem chega, quem fica e quem vai embora",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/04/contratacoes-do-botafogo-para-2027-veja-quem-chega-quem-fica-e-quem-vai-embora.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "04/12/2026"
         },
         {
           "titulo": "Acesso, clÃ¡ssicos e mais: veja cinco desafios de Pezzolano no Botafogo",
@@ -1135,6 +1135,14 @@
         }
       ],
       "Vitoria": [
+        {
+          "titulo": "LeBron James comanda vitória dos Sixers no reencontro com os Lakers em Los Angeles",
+          "resumo": "",
+          "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/25/lebron-james-comanda-vitoria-dos-sixers-no-reencontro-com-os-lakers-em-los-angeles.ghtml",
+          "imagem": "",
+          "data": "2026-12-26T01:16:26+00:00",
+          "dataFmt": "26/12/2026 01:16"
+        },
         {
           "titulo": "Técnico do Castanhal comemora vitórias em jogos contra Tuna e Urumajó: “Muito positivo”",
           "resumo": "",
@@ -1414,25 +1422,25 @@
           "dataFmt": "25/12/2026 08:00"
         },
         {
-          "titulo": "Grêmio acerta a contratação de centroavante João Klauss",
-          "resumo": "",
-          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/gremio-acerta-a-contratacao-de-centroavante-joao-klauss.ghtml",
-          "imagem": "",
-          "data": "2026-12-24T21:56:08+00:00",
-          "dataFmt": "24/12/2026 21:56"
-        },
-        {
-          "titulo": "Valores complicam renovação de Amuzu com o Grêmio; saiba mais",
-          "resumo": "",
-          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/valores-complicam-renovacao-de-amuzu-com-o-gremio-saiba-mais.ghtml",
-          "imagem": "",
-          "data": "2026-12-24T21:45:55+00:00",
-          "dataFmt": "24/12/2026 21:45"
-        },
-        {
           "titulo": "GrÃªmio contrata atacante do Remo",
           "resumo": "",
           "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/gremio-acerta-contratacao-de-atacante-do-remo.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "24/12/2026"
+        },
+        {
+          "titulo": "GrÃªmio acerta a contrataÃ§Ã£o de centroavante",
+          "resumo": "",
+          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/gremio-acerta-a-contratacao-de-centroavante-joao-klauss.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "24/12/2026"
+        },
+        {
+          "titulo": "Valores complicam renovaÃ§Ã£o de Amuzu; saiba",
+          "resumo": "",
+          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/valores-complicam-renovacao-de-amuzu-com-o-gremio-saiba-mais.ghtml",
           "imagem": "",
           "data": "",
           "dataFmt": "24/12/2026"
@@ -1985,6 +1993,14 @@
   "basquete": {
     "geral": [
       {
+        "titulo": "LeBron James comanda vitória dos Sixers no reencontro com os Lakers em Los Angeles",
+        "resumo": "",
+        "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/25/lebron-james-comanda-vitoria-dos-sixers-no-reencontro-com-os-lakers-em-los-angeles.ghtml",
+        "imagem": "",
+        "data": "2026-12-26T01:16:26+00:00",
+        "dataFmt": "26/12/2026 01:16"
+      },
+      {
         "titulo": "Wembanyama anota 41 pontos, e Spurs vencem Knicks no Madison Square Garden",
         "resumo": "",
         "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/25/wembanyama-anota-41-pontos-e-spurs-vencem-knicks-no-madison-square-garden.ghtml",
@@ -2103,14 +2119,6 @@
         "imagem": "",
         "data": "",
         "dataFmt": "22/12/2026"
-      },
-      {
-        "titulo": "Helinho lamenta lesÃ£o de Shaq Johnson e valoriza resposta do elenco do Franca",
-        "resumo": "",
-        "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/12/22/helinho-lamenta-lesao-de-shaq-johnson-e-valoriza-resposta-do-elenco-do-franca.ghtml",
-        "imagem": "",
-        "data": "",
-        "dataFmt": "22/12/2026"
       }
     ]
   },
@@ -2129,8 +2137,8 @@
         "resumo": "",
         "url": "https://ge.globo.com/combate/noticia/2026/12/24/cedric-doumbe-aplica-nocaute-brutal-em-jake-paul-no-sexto-round-assista.ghtml",
         "imagem": "",
-        "data": "2026-12-24T23:28:44+00:00",
-        "dataFmt": "24/12/2026 23:28"
+        "data": "",
+        "dataFmt": "24/12/2026"
       },
       {
         "titulo": "Em card de Jake Paul, Luan Medeiros e Pedro ConceiÃ§Ã£o vencem em Dubai",
