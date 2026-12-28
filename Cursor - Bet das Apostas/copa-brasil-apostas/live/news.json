@@ -1,174 +1,190 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-27T20:56:29.523202+00:00",
+    "atualizadoEm": "2026-12-28T00:40:25.980930+00:00",
     "fonte": "ge.globo.com",
     "fonteUrl": "https://ge.globo.com/"
   },
   "futebol": {
     "geral": [
       {
-        "titulo": "Crystal Palace x Arsenal - Campeonato Inglês 2026/27 - globoesporte.com",
+        "titulo": "Estrela do Norte confirma jogo contra a Desportiva pelo Troféu Camilo Cola",
+        "resumo": "",
+        "url": "https://ge.globo.com/es/futebol/times/estrela-do-norte/noticia/2026/12/27/estrela-do-norte-confirma-jogo-contra-a-desportiva-pelo-trofeu-camilo-cola.ghtml",
+        "imagem": "",
+        "data": "2026-12-28T00:06:10+00:00",
+        "dataFmt": "28/12/2026 00:06"
+      },
+      {
+        "titulo": "Inter encaminha acerto com zagueiro ex-Palmeiras que estava em Israel",
+        "resumo": "",
+        "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/27/inter-encaminha-acerto-com-zagueiro-ex-palmeiras-que-estava-em-israel.ghtml",
+        "imagem": "",
+        "data": "2026-12-28T00:04:37+00:00",
+        "dataFmt": "28/12/2026 00:04"
+      },
+      {
+        "titulo": "▶️ Altos 2 x 0 Lago Verde: veja os gols, lances e entrevistas do amistoso de pré-temporada",
+        "resumo": "",
+        "url": "https://ge.globo.com/pi/futebol/times/altos/playlist/-altos-2-x-0-lago-verde-veja-os-gols-lances-e-entrevistas-do-amistoso-de-pre-temporada.ghtml",
+        "imagem": "",
+        "data": "2026-12-28T00:01:06+00:00",
+        "dataFmt": "28/12/2026 00:01"
+      },
+      {
+        "titulo": "Brostel destaca comprometimento do Estrela e promete equipe competitiva contra a Desportiva",
+        "resumo": "",
+        "url": "https://ge.globo.com/es/futebol/times/estrela-do-norte/noticia/2026/12/27/brostel-destaca-comprometimento-do-estrela-e-promete-equipe-competitiva-contra-a-desportiva.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T23:58:59+00:00",
+        "dataFmt": "27/12/2026 23:58"
+      },
+      {
+        "titulo": "Capitão do Mirassol, João Victor é vendido para o futebol japonês",
+        "resumo": "",
+        "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/27/capitao-do-mirassol-joao-victor-e-vendido-para-o-futebol-japones.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T23:26:27+00:00",
+        "dataFmt": "27/12/2026 23:26"
+      },
+      {
+        "titulo": "Corinthians encaminha a venda de André para o Napoli por 11 milhões de euros",
+        "resumo": "",
+        "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/corinthians-encaminha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T23:01:16+00:00",
+        "dataFmt": "27/12/2026 23:01"
+      },
+      {
+        "titulo": "Santos insiste em novo empréstimo de Gabigol e negocia com o Cruzeiro",
+        "resumo": "",
+        "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/27/santos-insiste-em-novo-emprestimo-de-gabigol-e-negocia-com-o-cruzeiro.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T22:46:49+00:00",
+        "dataFmt": "27/12/2026 22:46"
+      },
+      {
+        "titulo": "IAPE vence Olímpia/Araioses nos pênaltis e conquista título inédito da Supercopa dos Campeões",
+        "resumo": "",
+        "url": "https://ge.globo.com/ma/futebol/noticia/2026/12/27/iape-vence-olimpiaaraioses-nos-penaltis-e-conquista-titulo-inedito-da-supercopa-dos-campeoes.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T22:39:17+00:00",
+        "dataFmt": "27/12/2026 22:39"
+      },
+      {
+        "titulo": "Atlético-PI acerta com atacante colombiana Maria Torres, ex-Santa Fé e Millonarios, para 2027",
+        "resumo": "",
+        "url": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/27/atletico-pi-acerta-com-atacante-colombiana-maria-torres-ex-santa-fe-e-millonarios-para-2027.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T22:27:53+00:00",
+        "dataFmt": "27/12/2026 22:27"
+      },
+      {
+        "titulo": "Flaco López, do Palmeiras, recebe homenagem em estádio que leva seu nome na Argentina",
+        "resumo": "",
+        "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/flaco-lopez-do-palmeiras-recebe-homenagem-em-estadio-que-leva-seu-nome-na-argentina.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T22:24:55+00:00",
+        "dataFmt": "27/12/2026 22:24"
+      },
+      {
+        "titulo": "Náutico anuncia contratação do zagueiro Anderson Jesus, ex-Vila Nova",
+        "resumo": "",
+        "url": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/27/nautico-anuncia-contratacao-do-zagueiro-anderson-jesus-ex-vila-nova.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T22:12:49+00:00",
+        "dataFmt": "27/12/2026 22:12"
+      },
+      {
+        "titulo": "Bahia aguarda Iago em reapresentação, e jogador não deve ficar no São Paulo",
+        "resumo": "",
+        "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/27/bahia-aguarda-iago-em-reapresentacao-e-jogador-nao-deve-ficar-no-sao-paulo.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T22:09:36+00:00",
+        "dataFmt": "27/12/2026 22:09"
+      },
+      {
+        "titulo": "Resumo da Central: São Paulo avança por atacante, barca vascaína e Santos recebe não por zagueiro",
+        "resumo": "",
+        "url": "https://ge.globo.com/pe/futebol/noticia/2026/12/27/resumo-da-central-sao-paulo-avanca-por-atacante-barca-vascaina-e-santos-recebe-nao-por-zagueiro.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T22:03:27+00:00",
+        "dataFmt": "27/12/2026 22:03"
+      },
+      {
+        "titulo": "Reforço do Botafogo-SP elogia \"tencatismo\" e destaca sequência de trabalho do técnico",
+        "resumo": "",
+        "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/27/reforco-do-botafogo-sp-elogia-tencatismo-e-destaca-longevidade-do-tecnico.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T21:59:10+00:00",
+        "dataFmt": "27/12/2026 21:59"
+      },
+      {
+        "titulo": "▶️ Veja os amistosos do Altos nesta pré-temporada para 2027",
+        "resumo": "",
+        "url": "https://ge.globo.com/pi/futebol/times/altos/playlist/-veja-os-amistosos-do-altos-nesta-pre-temporada-para-2027.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T21:58:39+00:00",
+        "dataFmt": "27/12/2026 21:58"
+      },
+      {
+        "titulo": "Altos vence o Lago Verde-MA por 2 a 0 em terceiro amistoso da pré-temporada para 2027",
+        "resumo": "",
+        "url": "https://ge.globo.com/pi/futebol/times/altos/noticia/2026/12/27/altos-vence-o-lago-verde-ma-por-2-a-0-em-terceiro-amistoso-da-pre-temporada-para-2027.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T21:55:10+00:00",
+        "dataFmt": "27/12/2026 21:55"
+      },
+      {
+        "titulo": "Hugo Souza diz que nova gestão se reuniu com líderes do Corinthians: \"Estão se empenhando\"",
+        "resumo": "",
+        "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/hugo-souza-diz-que-nova-gestao-se-reuniu-com-lideres-do-corinthians-estao-se-empenhando.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T21:33:44+00:00",
+        "dataFmt": "27/12/2026 21:33"
+      },
+      {
+        "titulo": "Santa Cruz anuncia contratação de zagueiro Ricardo Silva, ex-América-MG",
+        "resumo": "",
+        "url": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/27/santa-cruz-anuncia-contratacao-de-zagueiro-ricardo-silva-ex-america-mg.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T21:13:42+00:00",
+        "dataFmt": "27/12/2026 21:13"
+      },
+      {
+        "titulo": "Arsenal empata com Crystal Palace e vê cair diferença para o Manchester City",
         "resumo": "",
         "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/crystal-palace-Arsenal.ghtml",
         "imagem": "",
-        "data": "2026-12-27T20:53:57+00:00",
-        "dataFmt": "27/12/2026 20:53"
+        "data": "2026-12-27T21:08:58+00:00",
+        "dataFmt": "27/12/2026 21:08"
       },
       {
-        "titulo": "Deyverson reforça torcida pelo Vasco e revela propostas do futebol brasileiro",
+        "titulo": "Piauiense Valéria se despede do Internacional após título da Copa do Brasil Feminina 2026",
         "resumo": "",
-        "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/deyverson-reforca-torcida-pelo-vasco-e-revela-propostas-do-futebol-brasileiro.ghtml",
+        "url": "https://ge.globo.com/pi/futebol/futebol-feminino/noticia/2026/12/27/piauiense-valeria-se-despede-do-internacional-apos-titulo-da-copa-do-brasil-feminina-2026.ghtml",
         "imagem": "",
-        "data": "2026-12-27T20:50:18+00:00",
-        "dataFmt": "27/12/2026 20:50"
-      },
-      {
-        "titulo": "Manchester United vence o Nottingham Forest e deixa zona de rebaixamento",
-        "resumo": "",
-        "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/Manchesterunited-nottingham-forest.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T20:40:02+00:00",
-        "dataFmt": "27/12/2026 20:40"
-      },
-      {
-        "titulo": "Breno Bidon revela conversa e reage à saída de Yuri Alberto do Corinthians: \"Respeito a decisão\"",
-        "resumo": "",
-        "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/breno-bidon-revela-conversa-e-reage-a-saida-de-yuri-alberto-do-corinthians-respeito-a-decisao.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T20:37:29+00:00",
-        "dataFmt": "27/12/2026 20:37"
-      },
-      {
-        "titulo": "Ex-Gama-DF, zagueiro de 36 anos reforça Humaitá na próxima temporada",
-        "resumo": "",
-        "url": "https://ge.globo.com/ac/futebol/times/humaita/noticia/2026/12/27/ex-gama-df-zagueiro-de-36-anos-reforca-humaita-na-proxima-temporada.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T20:00:00+00:00",
-        "dataFmt": "27/12/2026 20:00"
-      },
-      {
-        "titulo": "Em amistoso em preparação ao Paraense, Tuna Luso vence o Cametá",
-        "resumo": "",
-        "url": "https://ge.globo.com/pa/futebol/times/tuna-luso/noticia/2026/12/27/em-amistoso-em-preparacao-ao-paraense-tuna-luso-vence-o-cameta.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:56:58+00:00",
-        "dataFmt": "27/12/2026 19:56"
-      },
-      {
-        "titulo": "Papa antecipa voo e chega ao Rio de Janeiro para iniciar trabalho no Flamengo",
-        "resumo": "",
-        "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/papa-antecipa-voo-e-chega-ao-rio-de-janeiro-para-iniciar-trabalho-no-flamengo.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:55:21+00:00",
-        "dataFmt": "27/12/2026 19:55"
-      },
-      {
-        "titulo": "Futura SAF do Comercial projeta clube com estrutura de Série C do Brasileiro",
-        "resumo": "",
-        "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/27/futura-saf-do-comercial-projeta-clube-com-estrutura-de-serie-c-do-brasileiro.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:46:20+00:00",
-        "dataFmt": "27/12/2026 19:46"
-      },
-      {
-        "titulo": "Afastado por problemas pessoais, zagueiro do Atlético-MG comenta futuro",
-        "resumo": "",
-        "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/27/afastado-por-problemas-pessoais-zagueiro-do-atletico-mg-comenta-futuro.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:45:31+00:00",
-        "dataFmt": "27/12/2026 19:45"
-      },
-      {
-        "titulo": "Luciano Lessa analisa pré-temporada do CSA e projeta evolução do elenco",
-        "resumo": "",
-        "url": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/27/luciano-lessa-analisa-pre-temporada-do-csa-e-projeta-evolucao-do-elenco.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:42:53+00:00",
-        "dataFmt": "27/12/2026 19:42"
-      },
-      {
-        "titulo": "Cristian revela conversas para trabalhar na base do Corinthians: \"Este convite não posso falar não\"",
-        "resumo": "",
-        "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/cristian-revela-conversas-para-trabalhar-na-base-do-corinthians-este-convite-nao-posso-falar-nao.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:40:51+00:00",
-        "dataFmt": "27/12/2026 19:40"
-      },
-      {
-        "titulo": "Zico explica polêmica com show da Xuxa no Maracanã e volta a criticar consórcio: \"Insensibilidade\"",
-        "resumo": "",
-        "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/zico-explica-polemica-com-show-da-xuxa-no-maracana-e-volta-a-criticar-consorcio-insensibilidade.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:40:44+00:00",
-        "dataFmt": "27/12/2026 19:40"
-      },
-      {
-        "titulo": "Mirassol se reapresenta para a temporada de 2027",
-        "resumo": "",
-        "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/27/mirassol-se-reapresenta-para-a-temporada-de-2027.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:36:40+00:00",
-        "dataFmt": "27/12/2026 19:36"
-      },
-      {
-        "titulo": "Bahia anuncia espanhol do Grupo City como novo diretor de futebol",
-        "resumo": "",
-        "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/27/bahia-anuncia-espanhol-do-grupo-city-como-novo-diretor-de-futebol.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:36:03+00:00",
-        "dataFmt": "27/12/2026 19:36"
-      },
-      {
-        "titulo": "Flamengo-PI anuncia e integra goleiro Luís Carlos ao elenco para o Piauiense 2027",
-        "resumo": "",
-        "url": "https://ge.globo.com/pi/futebol/noticia/2026/12/27/flamengo-pi-anuncia-e-integra-goleiro-luis-carlos-ao-elenco-para-o-piauiense-2027.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:27:14+00:00",
-        "dataFmt": "27/12/2026 19:27"
-      },
-      {
-        "titulo": "Nacional-AM mantém apenas três dos 10 jogadores que mais atuaram em 2026 para a temporada 2027; veja",
-        "resumo": "",
-        "url": "https://ge.globo.com/am/futebol/times/nacional-am/noticia/2026/12/27/nacional-am-mantem-apenas-tres-dos-10-jogadores-que-mais-atuaram-em-2026-para-a-temporada-2027-veja.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:21:16+00:00",
-        "dataFmt": "27/12/2026 19:21"
-      },
-      {
-        "titulo": "Atlético-AC e Galvez empatam em amistoso de pré-temporada no Florestinha",
-        "resumo": "",
-        "url": "https://ge.globo.com/ac/futebol/noticia/2026/12/27/atletico-ac-e-galvez-empataram-em-amistoso-de-pre-temporada-no-florestinha.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T19:03:21+00:00",
-        "dataFmt": "27/12/2026 19:03"
-      },
-      {
-        "titulo": "Times do TO enfrentam equipes de MT pela 1ª vez na Copa do Brasil; veja retrospecto em outros torneios",
-        "resumo": "",
-        "url": "https://ge.globo.com/to/futebol/copa-do-brasil/noticia/2026/12/27/times-do-to-enfrentam-equipes-de-mt-pela-1a-vez-na-copa-do-brasil-veja-retrospecto-em-outros-torneios.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T18:59:38+00:00",
-        "dataFmt": "27/12/2026 18:59"
-      },
-      {
-        "titulo": "De volta ao Paysandu, Alex Silva cita amadurecimento e avisa sobre estreia: \"Pronto desde que nasci\"",
-        "resumo": "",
-        "url": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/27/de-volta-ao-paysandu-alex-silva-cita-amadurecimento-e-avisa-sobre-estreia-pronto-desde-que-nasci.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T18:40:51+00:00",
-        "dataFmt": "27/12/2026 18:40"
-      },
-      {
-        "titulo": "Torcida do Fluminense escolhe permanência de Martinelli como melhor \"presente de Natal\" para 2027",
-        "resumo": "",
-        "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/27/torcida-do-fluminense-escolhe-permanencia-de-martinelli-como-melhor-presente-de-natal-para-2027.ghtml",
-        "imagem": "",
-        "data": "2026-12-27T17:56:01+00:00",
-        "dataFmt": "27/12/2026 17:56"
+        "data": "2026-12-27T21:04:32+00:00",
+        "dataFmt": "27/12/2026 21:04"
       }
     ],
     "times": {
       "Palmeiras": [
+        {
+          "titulo": "Inter encaminha acerto com zagueiro ex-Palmeiras que estava em Israel",
+          "resumo": "",
+          "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/27/inter-encaminha-acerto-com-zagueiro-ex-palmeiras-que-estava-em-israel.ghtml",
+          "imagem": "",
+          "data": "2026-12-28T00:04:37+00:00",
+          "dataFmt": "28/12/2026 00:04"
+        },
+        {
+          "titulo": "Flaco López, do Palmeiras, recebe homenagem em estádio que leva seu nome na Argentina",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/flaco-lopez-do-palmeiras-recebe-homenagem-em-estadio-que-leva-seu-nome-na-argentina.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T22:24:55+00:00",
+          "dataFmt": "27/12/2026 22:24"
+        },
         {
           "titulo": "Palmeiras abre 2027 com maratona e disputará três títulos em dois meses",
           "resumo": "",
@@ -178,20 +194,20 @@
           "dataFmt": "27/12/2026 17:32"
         },
         {
-          "titulo": "Entenda os motivos para Palmeiras contratar Lucas Barbosa e usar \"cláusula Real Madrid\" com Belé",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/entenda-os-motivos-para-palmeiras-contratar-lucas-barbosa-e-usar-clausula-real-madrid-com-bele.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T07:00:01+00:00",
-          "dataFmt": "27/12/2026 07:00"
-        },
-        {
           "titulo": "Palmeiras fica perto de anunciar Lucas Barbosa",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/26/bele-se-acerta-com-bragantino-e-negociacao-do-palmeiras-por-lucas-barbosa-fica-perto-de-anuncio.ghtml",
           "imagem": "",
           "data": "",
           "dataFmt": "26/12/2026"
+        },
+        {
+          "titulo": "Por que o Palmeiras decidiu usar \"clÃ¡usula Real Madrid\" com BelÃ©",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/entenda-os-motivos-para-palmeiras-contratar-lucas-barbosa-e-usar-clausula-real-madrid-com-bele.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "Base: VerdÃ£o negocia contrataÃ§Ã£o de senegalÃªs de 17 anos",
@@ -210,22 +226,6 @@
           "dataFmt": "26/12/2026"
         },
         {
-          "titulo": "Entenda por que Felipe Anderson e Emi MartÃ­nez podem sair",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/25/entenda-por-que-felipe-anderson-e-emiliano-martinez-podem-ser-os-primeiros-a-deixar-o-palmeiras.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "25/12/2026"
-        },
-        {
-          "titulo": "As fÃ©rias de Abel: tÃ©cnico corre com carro novo em Lousada",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/24/as-ferias-de-abel-tecnico-do-palmeiras-corre-com-carro-novo-na-pista-de-lousada-em-portugal.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "24/12/2026"
-        },
-        {
           "titulo": "O que o Palmeiras pensa sobre Benedetti e reforÃ§os para a defesa",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/26/benedetti-fecha-ano-em-alta-e-palmeiras-nao-planeja-contratar-zagueiros-no-inicio-de-2027.ghtml",
@@ -234,7 +234,7 @@
           "dataFmt": "26/12/2026"
         },
         {
-          "titulo": "Abel passa Natal vestido de Palmeiras e manda mensagem",
+          "titulo": "Abel Ferreira passa Natal em Portugal vestido de Palmeiras e manda mensagem",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/25/abel-ferreira-passa-natal-em-portugal-vestido-de-palmeiras-e-manda-mensagem.ghtml",
           "imagem": "",
@@ -242,31 +242,47 @@
           "dataFmt": "25/12/2026"
         },
         {
-          "titulo": "Presente de Natal? Palmeiras planeja atÃ© trÃªs contrataÃ§Ãµes",
+          "titulo": "Entenda por que Felipe Anderson e Emiliano MartÃ­nez podem ser os primeiros a deixar o Palmeiras",
           "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/24/presente-de-natal-palmeiras-planeja-ate-tres-contratacoes-para-2027.ghtml",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/25/entenda-por-que-felipe-anderson-e-emiliano-martinez-podem-ser-os-primeiros-a-deixar-o-palmeiras.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "25/12/2026"
+        },
+        {
+          "titulo": "As fÃ©rias de Abel: tÃ©cnico do Palmeiras corre com carro novo na pista de Lousada, em Portugal",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/24/as-ferias-de-abel-tecnico-do-palmeiras-corre-com-carro-novo-na-pista-de-lousada-em-portugal.ghtml",
           "imagem": "",
           "data": "",
           "dataFmt": "24/12/2026"
         },
         {
-          "titulo": "Sub-20: VerdÃ£o contrata ex-Cruzeiro e quer atacante do GrÃªmio",
+          "titulo": "Presente de Natal? Palmeiras planeja atÃ© trÃªs contrataÃ§Ãµes para 2027",
           "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/24/presente-de-natal-palmeiras-planeja-ate-tres-contratacoes-para-2027.ghtml",
           "imagem": "",
           "data": "",
-          "dataFmt": "23/12/2026"
-        },
-        {
-          "titulo": "Conmebol divulga premiaÃ§Ã£o pelo tÃ­tulo da Libertadores; veja",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/conmebol-divulga-premiacao-de-r-193-milhoes-ao-palmeiras-por-titulo-da-libertadores.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "23/12/2026"
+          "dataFmt": "24/12/2026"
         }
       ],
       "Flamengo": [
+        {
+          "titulo": "Flamengo derrota o Minas fora de casa e emplaca quarta vitória consecutiva no NBB",
+          "resumo": "",
+          "url": "https://ge.globo.com/basquete/noticia/2026/12/27/flamengo-derrota-o-minas-fora-de-casa-e-emplaca-quarta-vitoria-consecutiva-no-nbb.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T22:54:54+00:00",
+          "dataFmt": "27/12/2026 22:54"
+        },
+        {
+          "titulo": "Léo Ortiz revela empolgação do elenco com chegada de Papa ao Flamengo e projeta início corrido em 2027",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/leo-ortiz-revela-empolgacao-do-elenco-com-chegada-de-papa-ao-flamengo-e-projeta-inicio-corrido-em-2027.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T21:04:29+00:00",
+          "dataFmt": "27/12/2026 21:04"
+        },
         {
           "titulo": "Papa antecipa voo e chega ao Rio de Janeiro para iniciar trabalho no Flamengo",
           "resumo": "",
@@ -300,20 +316,20 @@
           "dataFmt": "27/12/2026 16:52"
         },
         {
-          "titulo": "Pedro e Samuel Lino lideram ranking de quem mais jogou pelo Flamengo em 2026; veja lista",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/pedro-e-samuel-lino-lideram-ranking-de-quem-mais-jogou-pelo-flamengo-em-2026-veja-lista.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T07:00:01+00:00",
-          "dataFmt": "27/12/2026 07:00"
-        },
-        {
           "titulo": "ContrataÃ§Ãµes do Fla: veja quem chega, quem fica e quem vai embora",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/04/contratacoes-do-flamengo-para-2027-veja-quem-chega-quem-fica-e-quem-vai-embora.ghtml",
           "imagem": "",
           "data": "",
           "dataFmt": "04/12/2026"
+        },
+        {
+          "titulo": "Pedro e Lino lideram ranking de quem mais jogou em 2026; veja lista",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/pedro-e-samuel-lino-lideram-ranking-de-quem-mais-jogou-pelo-flamengo-em-2026-veja-lista.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "Flamengo chega a acordo para renovar emprÃ©stimo de Juan Sayago",
@@ -346,22 +362,6 @@
           "imagem": "",
           "data": "",
           "dataFmt": "25/12/2026"
-        },
-        {
-          "titulo": "De la Cruz completa trÃªs anos no Fla em meio a questionamentos",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/24/de-la-cruz-completa-tres-anos-de-flamengo-em-meio-a-debate-sobre-saida-e-esperanca-com-papa.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "24/12/2026"
-        },
-        {
-          "titulo": "Quem sÃ£o os jogadores do sub-16 elogiados por Bap",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/24/quem-sao-os-jogadores-do-sub-16-do-flamengo-elogiados-por-bap-categoria-que-temos-muito-orgulho.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "24/12/2026"
         }
       ],
       "Athletico-PR": [
@@ -374,12 +374,12 @@
           "dataFmt": "27/12/2026 17:23"
         },
         {
-          "titulo": "Athletico anuncia a contratação de Luan Cândido como primeiro reforço para 2027",
+          "titulo": "Athletico anuncia Luan CÃ¢ndido como primeiro reforÃ§o para 2027",
           "resumo": "",
           "url": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/27/athletico-anuncia-a-contratacao-de-luan-candido-como-primeiro-reforco-para-2027.ghtml",
           "imagem": "",
-          "data": "2026-12-27T10:58:38+00:00",
-          "dataFmt": "27/12/2026 10:58"
+          "data": "",
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "Olho neles! Cinco promessas do Athletico no Paranaense",
@@ -456,20 +456,12 @@
           "dataFmt": "27/12/2026 14:06"
         },
         {
-          "titulo": "E as contratações? Fluminense pode virar 2026 sem reforços e viver cenário inédito nos últimos 10 anos",
+          "titulo": "Fluminense pode virar 2026 sem reforÃ§os em cenÃ¡rio inÃ©dito em 10 anos",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/27/e-as-contratacoes-fluminense-pode-virar-2026-sem-reforcos-e-viver-cenario-inedito-nos-ultimos-10-anos.ghtml",
           "imagem": "",
-          "data": "2026-12-27T07:00:01+00:00",
-          "dataFmt": "27/12/2026 07:00"
-        },
-        {
-          "titulo": "Botafogo tenta Lavega, do Fluminense, para abater dívida por Savarino",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/27/botafogo-tenta-lavega-do-fluminense-para-abater-divida-por-savarino.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T05:00:01+00:00",
-          "dataFmt": "27/12/2026 05:00"
+          "data": "",
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "ContrataÃ§Ãµes do Flu para 2027: veja quem chega, quem fica e quem vai embora",
@@ -534,9 +526,25 @@
           "imagem": "",
           "data": "",
           "dataFmt": "24/12/2026"
+        },
+        {
+          "titulo": "Fluminense pretende usar Savarino como meia apÃ³s saÃ­da de Ganso",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/24/fluminense-pretende-usar-savarino-como-meia-apos-saida-de-ganso.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "24/12/2026"
         }
       ],
       "Cruzeiro": [
+        {
+          "titulo": "Santos insiste em novo empréstimo de Gabigol e negocia com o Cruzeiro",
+          "resumo": "",
+          "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/27/santos-insiste-em-novo-emprestimo-de-gabigol-e-negocia-com-o-cruzeiro.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T22:46:49+00:00",
+          "dataFmt": "27/12/2026 22:46"
+        },
         {
           "titulo": "Cruzeiro inicia trabalhos para 2027; confira as novidades do elenco",
           "resumo": "",
@@ -554,14 +562,6 @@
           "dataFmt": "27/12/2026 16:21"
         },
         {
-          "titulo": "Com Gabigol e outros emprestados de volta, Cruzeiro terá destinos a definir para 2027",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/27/com-gabigol-e-outros-emprestados-de-volta-cruzeiro-tera-futuros-a-definir-para-2027.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T07:00:01+00:00",
-          "dataFmt": "27/12/2026 07:00"
-        },
-        {
           "titulo": "IndependÃªncia ou MineirÃ£o? Cruzeiro busca acordo para 2027",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/25/independencia-ou-mineirao-cruzeiro-busca-acordo-para-reduzir-gastos-em-2027.ghtml",
@@ -576,6 +576,14 @@
           "imagem": "",
           "data": "",
           "dataFmt": "26/12/2026"
+        },
+        {
+          "titulo": "Com Gabigol e outros emprestados, Cruzeiro terÃ¡ destinos a definir",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/27/com-gabigol-e-outros-emprestados-de-volta-cruzeiro-tera-futuros-a-definir-para-2027.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "Mais de 1 milhÃ£o de torcedores: raio-x do pÃºblico do Cruzeiro",
@@ -624,17 +632,17 @@
           "imagem": "",
           "data": "",
           "dataFmt": "24/12/2026"
-        },
-        {
-          "titulo": "Craques da pescaria? ConheÃ§a o reduto de Matheus Pereira e do elenco do Cruzeiro fora de campo",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/23/craques-da-pescaria-conheca-o-reduto-de-matheus-pereira-e-do-elenco-do-cruzeiro-fora-de-campo.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "23/12/2026"
         }
       ],
       "Bahia": [
+        {
+          "titulo": "Bahia aguarda Iago em reapresentação, e jogador não deve ficar no São Paulo",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/27/bahia-aguarda-iago-em-reapresentacao-e-jogador-nao-deve-ficar-no-sao-paulo.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T22:09:36+00:00",
+          "dataFmt": "27/12/2026 22:09"
+        },
         {
           "titulo": "Bahia anuncia espanhol do Grupo City como novo diretor de futebol",
           "resumo": "",
@@ -776,14 +784,6 @@
           "dataFmt": "27/12/2026 14:12"
         },
         {
-          "titulo": "Coritiba rejeita oferta do Santos por Jacy, aumenta pedida e busca renovação",
-          "resumo": "",
-          "url": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/27/coritiba-rejeita-oferta-do-santos-aumenta-pedida-por-jacy-e-busca-renovacao.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T10:45:05+00:00",
-          "dataFmt": "27/12/2026 10:45"
-        },
-        {
           "titulo": "Elenco do Coritiba se reapresenta para 2027; veja imagens",
           "resumo": "",
           "url": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/26/coritiba-se-reapresenta-para-2027-com-pre-temporada-intensa-e-folga-curta-no-reveillon-veja-imagens.ghtml",
@@ -834,14 +834,6 @@
           "dataFmt": "27/12/2026 19:45"
         },
         {
-          "titulo": "Lateral supera reforços de R$ 80 milhões e vive temporada artilheira no Atlético-MG",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/27/lateral-supera-reforcos-de-r-80-milhoes-e-vive-temporada-artilheira-no-atletico-mg.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T07:00:01+00:00",
-          "dataFmt": "27/12/2026 07:00"
-        },
-        {
           "titulo": "Com investimento de R$ 200 mi, ataque tem piores mÃ©dias de gols no sÃ©culo",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/26/com-investimento-de-r-200-milhoes-ataque-tem-piores-medias-de-gols-do-atletico-mg-no-seculo.ghtml",
@@ -864,6 +856,14 @@
           "imagem": "",
           "data": "",
           "dataFmt": "23/12/2026"
+        },
+        {
+          "titulo": "Lateral supera reforÃ§os de R$ 80 milhÃµes e vive temporada artilheira",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/27/lateral-supera-reforcos-de-r-80-milhoes-e-vive-temporada-artilheira-no-atletico-mg.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "Veja quem chega, quem fica e quem vai embora do AtlÃ©tico",
@@ -924,6 +924,22 @@
       ],
       "Corinthians": [
         {
+          "titulo": "Corinthians encaminha a venda de André para o Napoli por 11 milhões de euros",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/corinthians-encaminha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T23:01:16+00:00",
+          "dataFmt": "27/12/2026 23:01"
+        },
+        {
+          "titulo": "Hugo Souza diz que nova gestão se reuniu com líderes do Corinthians: \"Estão se empenhando\"",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/hugo-souza-diz-que-nova-gestao-se-reuniu-com-lideres-do-corinthians-estao-se-empenhando.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T21:33:44+00:00",
+          "dataFmt": "27/12/2026 21:33"
+        },
+        {
           "titulo": "Breno Bidon revela conversa e reage à saída de Yuri Alberto do Corinthians: \"Respeito a decisão\"",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/breno-bidon-revela-conversa-e-reage-a-saida-de-yuri-alberto-do-corinthians-respeito-a-decisao.ghtml",
@@ -940,12 +956,12 @@
           "dataFmt": "27/12/2026 19:40"
         },
         {
-          "titulo": "GYM: saída de Yuri Alberto encerra ciclo do trio que fez sucesso no Corinthians; veja números",
+          "titulo": "SaÃ­da de Yuri Alberto encerra ciclo do trio GYM no TimÃ£o",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/gym-saida-de-yuri-alberto-encerra-ciclo-do-trio-que-fez-sucesso-no-corinthians-veja-numeros.ghtml",
           "imagem": "",
-          "data": "2026-12-27T07:00:01+00:00",
-          "dataFmt": "27/12/2026 07:00"
+          "data": "",
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "Promessa da base jogou tÃªnis com Nadal e passou por rival",
@@ -956,7 +972,7 @@
           "dataFmt": "26/12/2026"
         },
         {
-          "titulo": "Veja o ranking de quem mais jogou pelo TimÃ£o em 2026",
+          "titulo": "Veja o ranking de quem mais jogou pelo Corinthians em 2026",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/25/veja-o-ranking-de-quem-mais-jogou-pelo-corinthians-em-2026.ghtml",
           "imagem": "",
@@ -964,7 +980,7 @@
           "dataFmt": "25/12/2026"
         },
         {
-          "titulo": "Corinthians recebe R$ 40 milhÃµes da XP e paga algumas dÃ­vidas",
+          "titulo": "Corinthians recebe R$ 40 milhÃµes da XP e paga parcelas do acordo com a UniÃ£o, salÃ¡rios e 13Âº",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/corinthians-recebe-r-40-milhoes-da-xp-e-paga-parcelas-de-acordo-com-a-uniao-salarios-e-13o.ghtml",
           "imagem": "",
@@ -972,23 +988,7 @@
           "dataFmt": "24/12/2026"
         },
         {
-          "titulo": "Zenit ameaÃ§a processar Corinthians na Fifa por Yuri Alberto",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/ceo-do-zenit-ameaca-processar-corinthians-na-fifa-por-yuri-alberto.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "23/12/2026"
-        },
-        {
-          "titulo": "Entenda o que fez Yuri recuar de briga judicial e fechar acordo",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/bastidores-entenda-o-que-fez-yuri-alberto-recuar-de-briga-judicial-e-fechar-acordo-com-o-corinthians.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "22/12/2026"
-        },
-        {
-          "titulo": "Saiba onde estÃ£o os atletas envolvidos na compra de Yuri",
+          "titulo": "Do AzerbaijÃ£o Ã  RÃºssia: onde estÃ£o os atletas envolvidos na compra de Yuri Alberto pelo Corinthians",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/do-azerbaijao-a-russia-onde-estao-os-atletas-envolvidos-na-compra-de-yuri-alberto-pelo-corinthians.ghtml",
           "imagem": "",
@@ -996,7 +996,7 @@
           "dataFmt": "24/12/2026"
         },
         {
-          "titulo": "Fifa retira os seis transfer bans que fariam o TimÃ£o perder pontos no BrasileirÃ£o",
+          "titulo": "Fifa retira os seis transfer bans que fariam o Corinthians perder pontos no BrasileirÃ£o",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/fifa-retira-os-seis-transfer-bans-que-fariam-o-corinthians-perder-pontos-no-brasileirao.ghtml",
           "imagem": "",
@@ -1004,7 +1004,7 @@
           "dataFmt": "23/12/2026"
         },
         {
-          "titulo": "Corinthians demite trÃªs profissionais do futebol",
+          "titulo": "Corinthians desliga supervisor, preparador de goleiros e observador tÃ©cnico",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/supervisor-preparador-de-goleiros-e-observador-tecnico-sao-desligados-do-corinthians.ghtml",
           "imagem": "",
@@ -1021,6 +1021,14 @@
         }
       ],
       "Botafogo": [
+        {
+          "titulo": "Reforço do Botafogo-SP elogia \"tencatismo\" e destaca sequência de trabalho do técnico",
+          "resumo": "",
+          "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/27/reforco-do-botafogo-sp-elogia-tencatismo-e-destaca-longevidade-do-tecnico.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T21:59:10+00:00",
+          "dataFmt": "27/12/2026 21:59"
+        },
         {
           "titulo": "Cruzeiro vence o Botafogo de virada no NBB",
           "resumo": "",
@@ -1054,12 +1062,12 @@
           "dataFmt": "27/12/2026 13:00"
         },
         {
-          "titulo": "Botafogo tenta Lavega, do Fluminense, para abater dívida por Savarino",
+          "titulo": "Botafogo tenta Lavega, do Fluminense, para abater dÃ­vida por Savarino",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/27/botafogo-tenta-lavega-do-fluminense-para-abater-divida-por-savarino.ghtml",
           "imagem": "",
-          "data": "2026-12-27T05:00:01+00:00",
-          "dataFmt": "27/12/2026 05:00"
+          "data": "",
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "ContrataÃ§Ãµes do Botafogo para 2027: veja quem chega, quem fica e quem vai embora",
@@ -1108,17 +1116,17 @@
           "imagem": "",
           "data": "",
           "dataFmt": "25/12/2026"
-        },
-        {
-          "titulo": "VotaÃ§Ã£o: torcida aprova contrataÃ§Ã£o de Pezzolano; veja",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/25/votacao-torcida-do-botafogo-aprova-contratacao-de-pezzolano-veja.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "25/12/2026"
         }
       ],
       "Vitoria": [
+        {
+          "titulo": "Flamengo derrota o Minas fora de casa e emplaca quarta vitória consecutiva no NBB",
+          "resumo": "",
+          "url": "https://ge.globo.com/basquete/noticia/2026/12/27/flamengo-derrota-o-minas-fora-de-casa-e-emplaca-quarta-vitoria-consecutiva-no-nbb.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T22:54:54+00:00",
+          "dataFmt": "27/12/2026 22:54"
+        },
         {
           "titulo": "Franca vira sobre Osasco no último quarto e chega à 11ª vitória seguida no NBB",
           "resumo": "",
@@ -1134,22 +1142,6 @@
           "imagem": "",
           "data": "2026-12-27T12:13:23+00:00",
           "dataFmt": "27/12/2026 12:13"
-        },
-        {
-          "titulo": "Rio de Janeiro lidera ranking de atletas e vitórias no Jungle Fight em 2026",
-          "resumo": "",
-          "url": "https://ge.globo.com/combate/noticia/2026/12/27/rio-de-janeiro-lidera-ranking-de-atletas-e-vitorias-no-jungle-fight-em-2026.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T11:00:00+00:00",
-          "dataFmt": "27/12/2026 11:00"
-        },
-        {
-          "titulo": "Cooper Flagg bate novo recorde na NBA para liderar vitória do Dallas Mavericks sobre o Phoenix Suns",
-          "resumo": "",
-          "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/27/cooper-flagg-bate-novo-recorde-na-nba-para-liderar-vitoria-do-dallas-mavericks-sobre-o-phoenix-suns.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T07:31:29+00:00",
-          "dataFmt": "27/12/2026 07:31"
         },
         {
           "titulo": "Seis atletas do profissional do VitÃ³ria iniciam prÃ©-temporada",
@@ -1186,6 +1178,22 @@
       ],
       "Sao-Paulo": [
         {
+          "titulo": "Bahia aguarda Iago em reapresentação, e jogador não deve ficar no São Paulo",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/27/bahia-aguarda-iago-em-reapresentacao-e-jogador-nao-deve-ficar-no-sao-paulo.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T22:09:36+00:00",
+          "dataFmt": "27/12/2026 22:09"
+        },
+        {
+          "titulo": "Resumo da Central: São Paulo avança por atacante, barca vascaína e Santos recebe não por zagueiro",
+          "resumo": "",
+          "url": "https://ge.globo.com/pe/futebol/noticia/2026/12/27/resumo-da-central-sao-paulo-avanca-por-atacante-barca-vascaina-e-santos-recebe-nao-por-zagueiro.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T22:03:27+00:00",
+          "dataFmt": "27/12/2026 22:03"
+        },
+        {
           "titulo": "São Paulo avança pela contratação de Adson, do Vasco",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/sao-paulo-avanca-pela-contratacao-de-adson-do-vasco.ghtml",
@@ -1194,20 +1202,12 @@
           "dataFmt": "27/12/2026 16:34"
         },
         {
-          "titulo": "Lucas lidera lista de jogadores que mais desfalcaram o São Paulo por lesão no ano",
+          "titulo": "Lucas lidera lista dos que mais desfalcaram o SÃ£o Paulo por lesÃ£o",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/27/lucas-lidera-lista-de-jogadores-que-mais-desfalcaram-o-sao-paulo-por-lesao-no-ano.ghtml",
           "imagem": "",
-          "data": "2026-12-27T07:00:01+00:00",
-          "dataFmt": "27/12/2026 07:00"
-        },
-        {
-          "titulo": "RenovaÃ§Ã£o de Lucas: decisÃ£o sobre futuro fica para 2027",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/26/sao-paulo-inicia-conversas-com-lucas-por-renovacao-mas-definicao-fica-para-janeiro.ghtml",
-          "imagem": "",
           "data": "",
-          "dataFmt": "26/12/2026"
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "Como Ã© a transiÃ§Ã£o da base ao profissional que causou polÃªmica",
@@ -1218,52 +1218,12 @@
           "dataFmt": "26/12/2026"
         },
         {
-          "titulo": "Entenda por que TetÃª disputarÃ¡ a Copinha pelo SÃ£o Paulo",
+          "titulo": "SÃ£o Paulo inicia conversas com Lucas por renovaÃ§Ã£o, mas definiÃ§Ã£o fica para  janeiro",
           "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/24/sao-paulo-prioriza-tempo-de-jogo-e-tete-disputara-a-copinha-em-2027.ghtml",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/26/sao-paulo-inicia-conversas-com-lucas-por-renovacao-mas-definicao-fica-para-janeiro.ghtml",
           "imagem": "",
           "data": "",
-          "dataFmt": "24/12/2026"
-        },
-        {
-          "titulo": "SÃ£o Paulo encaminha contrataÃ§Ã£o do zagueiro Kanu, do Bahia",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sao-paulo-encaminha-contratacao-de-zagueiro-kanu-do-bahia-veja-detalhes-do-acordo.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "23/12/2026"
-        },
-        {
-          "titulo": "Pedro Lima estÃ¡ na mira de trÃªs clubes; veja planos do lateral",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/tres-clubes-procuram-pedro-lima-mas-lateral-quer-seguir-no-sao-paulo.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "23/12/2026"
-        },
-        {
-          "titulo": "SÃ£o Paulo libera Maik para time da UcrÃ¢nia",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sao-paulo-libera-maik-para-time-da-ucrania-clube-mantem-porcentagem.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "23/12/2026"
-        },
-        {
-          "titulo": "Guanaes se reÃºne com CÃ­cero Souza pela primeira vez no CT",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/22/guanaes-se-reune-com-cicero-souza-pela-primeira-vez-no-ct-do-sao-paulo.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "22/12/2026"
-        },
-        {
-          "titulo": "Entenda mudanÃ§a de perfil do SÃ£o Paulo na busca por reforÃ§os",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sob-nova-direcao-sao-paulo-muda-perfil-e-prioriza-o-mercado-nacional.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "23/12/2026"
+          "dataFmt": "26/12/2026"
         },
         {
           "titulo": "Presente de Natal? Otimistas, SÃ£o Paulo e Lucas se reÃºnem para negociar renovaÃ§Ã£o de contrato",
@@ -1272,9 +1232,65 @@
           "imagem": "",
           "data": "",
           "dataFmt": "25/12/2026"
+        },
+        {
+          "titulo": "SÃ£o Paulo prioriza tempo de jogo, e TetÃª disputarÃ¡ a Copinha em 2027",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/24/sao-paulo-prioriza-tempo-de-jogo-e-tete-disputara-a-copinha-em-2027.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "24/12/2026"
+        },
+        {
+          "titulo": "SÃ£o Paulo encaminha a contrataÃ§Ã£o do zagueiro Kanu, do Bahia; veja detalhes do acordo",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sao-paulo-encaminha-contratacao-de-zagueiro-kanu-do-bahia-veja-detalhes-do-acordo.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "23/12/2026"
+        },
+        {
+          "titulo": "TrÃªs clubes procuram Pedro Lima, mas lateral quer seguir no SÃ£o Paulo",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/tres-clubes-procuram-pedro-lima-mas-lateral-quer-seguir-no-sao-paulo.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "23/12/2026"
+        },
+        {
+          "titulo": "SÃ£o Paulo libera Maik para time da UcrÃ¢nia; clube mantÃ©m porcentagem",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sao-paulo-libera-maik-para-time-da-ucrania-clube-mantem-porcentagem.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "23/12/2026"
+        },
+        {
+          "titulo": "Sob nova direÃ§Ã£o, SÃ£o Paulo muda perfil e prioriza o mercado nacional",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sob-nova-direcao-sao-paulo-muda-perfil-e-prioriza-o-mercado-nacional.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "23/12/2026"
         }
       ],
       "Santos": [
+        {
+          "titulo": "Santos insiste em novo empréstimo de Gabigol e negocia com o Cruzeiro",
+          "resumo": "",
+          "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/27/santos-insiste-em-novo-emprestimo-de-gabigol-e-negocia-com-o-cruzeiro.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T22:46:49+00:00",
+          "dataFmt": "27/12/2026 22:46"
+        },
+        {
+          "titulo": "Resumo da Central: São Paulo avança por atacante, barca vascaína e Santos recebe não por zagueiro",
+          "resumo": "",
+          "url": "https://ge.globo.com/pe/futebol/noticia/2026/12/27/resumo-da-central-sao-paulo-avanca-por-atacante-barca-vascaina-e-santos-recebe-nao-por-zagueiro.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T22:03:27+00:00",
+          "dataFmt": "27/12/2026 22:03"
+        },
         {
           "titulo": "Torneio de beach tennis reúne atletas com mais de 50 anos em Itanhaém",
           "resumo": "",
@@ -1292,20 +1308,12 @@
           "dataFmt": "27/12/2026 17:23"
         },
         {
-          "titulo": "Coritiba rejeita oferta do Santos por Jacy, aumenta pedida e busca renovação",
-          "resumo": "",
-          "url": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/27/coritiba-rejeita-oferta-do-santos-aumenta-pedida-por-jacy-e-busca-renovacao.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T10:45:05+00:00",
-          "dataFmt": "27/12/2026 10:45"
-        },
-        {
-          "titulo": "Time forte x dívida: Santos precisa reduzir folha salarial, mas esbarra em projeto para Libertadores",
+          "titulo": "Santos precisa reduzir folha, mas esbarra em projeto Liberta",
           "resumo": "",
           "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/27/time-forte-x-divida-santos-precisa-reduzir-folha-salarial-mas-esbarra-em-projeto-para-libertadores.ghtml",
           "imagem": "",
-          "data": "2026-12-27T07:00:01+00:00",
-          "dataFmt": "27/12/2026 07:00"
+          "data": "",
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "A aposta do Santos para recuperar mais de 7 mil sÃ³cios-torcedores",
@@ -1316,7 +1324,7 @@
           "dataFmt": "26/12/2026"
         },
         {
-          "titulo": "Santos mantÃ©m base em meio Ã s dificuldades no mercado",
+          "titulo": "Santos consegue manter base titular para 2027 em meio Ã s dificuldades no mercado",
           "resumo": "",
           "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/25/santos-consegue-manter-base-titular-para-2027-em-meio-as-dificuldades-no-mercado.ghtml",
           "imagem": "",
@@ -1324,7 +1332,7 @@
           "dataFmt": "25/12/2026"
         },
         {
-          "titulo": "Quanto o Santos precisa quitar em dÃ­vidas para registrar contrataÃ§Ãµes",
+          "titulo": "Veja quanto o Santos precisa quitar em dÃ­vidas para poder registrar eventuais novas contrataÃ§Ãµes",
           "resumo": "",
           "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/24/veja-quanto-o-santos-precisa-quitar-em-dividas-para-poder-registrar-eventuais-novas-contratacoes.ghtml",
           "imagem": "",
@@ -1340,7 +1348,7 @@
           "dataFmt": "23/12/2026"
         },
         {
-          "titulo": "Santos Ã© condenado e pode sofrer novos transfer bans",
+          "titulo": "Santos Ã© condenado a pagar CuiabÃ¡ e Coritiba em atÃ© dez dias e pode sofrer novos transfer bans",
           "resumo": "",
           "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/santos-e-condenado-a-pagar-cuiaba-e-coritiba-em-ate-dez-dias-e-pode-sofrer-novo-transfer-ban.ghtml",
           "imagem": "",
@@ -1348,28 +1356,20 @@
           "dataFmt": "23/12/2026"
         },
         {
-          "titulo": "Veja quanto o Santos gasta com salÃ¡rios e os planos para 2027",
+          "titulo": "Santos avanÃ§a por renovaÃ§Ãµes de Arthur e Philippe Coutinho",
           "resumo": "",
-          "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/22/saiba-quanto-o-santos-gasta-com-o-elenco-profissional-e-quais-sao-os-planos-para-2027.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "22/12/2026"
-        },
-        {
-          "titulo": "Santos ou Cruzeiro? Veja como estÃ¡ a situaÃ§Ã£o de Gabigol",
-          "resumo": "",
-          "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/gabigol-entre-santos-e-cruzeiro-veja-como-esta-a-situacao-do-atacante.ghtml",
+          "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/santos-avanca-por-renovacoes-de-arthur-e-philippe-coutinho.ghtml",
           "imagem": "",
           "data": "",
           "dataFmt": "23/12/2026"
         },
         {
-          "titulo": "Santos vai mandar primeiro jogo do PaulistÃ£o no interior",
+          "titulo": "Gabigol entre Santos e Cruzeiro: veja como estÃ¡ a situaÃ§Ã£o do atacante",
           "resumo": "",
-          "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/22/santos-deve-estrear-no-paulistao-em-sao-jose-dos-campos-e-fazer-pre-temporada-em-atibaia.ghtml",
+          "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/gabigol-entre-santos-e-cruzeiro-veja-como-esta-a-situacao-do-atacante.ghtml",
           "imagem": "",
           "data": "",
-          "dataFmt": "22/12/2026"
+          "dataFmt": "23/12/2026"
         }
       ],
       "Gremio": [
@@ -1382,28 +1382,20 @@
           "dataFmt": "27/12/2026 17:08"
         },
         {
-          "titulo": "Qual foi o gol mais bonito do Grêmio em 2026? Veja os vídeos e vote",
-          "resumo": "",
-          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/27/qual-foi-o-gol-mais-bonito-do-gremio-em-2026-veja-os-videos-e-vote.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T08:00:00+00:00",
-          "dataFmt": "27/12/2026 08:00"
-        },
-        {
-          "titulo": "Grêmio Prudente anuncia a contratação do zagueiro Guilherme Cerqueira",
-          "resumo": "",
-          "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/gremio-prudente/noticia/2026/12/27/gremio-prudente-anuncia-a-contratacao-do-zagueiro-guilherme-cerqueira.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T05:39:21+00:00",
-          "dataFmt": "27/12/2026 05:39"
-        },
-        {
           "titulo": "ContrataÃ§Ã£o de centroavante reabre disputa pela posiÃ§Ã£o no GrÃªmio",
           "resumo": "",
           "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/26/centroavante-da-mls-reabre-disputa-pela-posicao-no-gremio-apos-saida-de-carlos-vinicius.ghtml",
           "imagem": "",
           "data": "",
           "dataFmt": "26/12/2026"
+        },
+        {
+          "titulo": "Qual foi o gol mais bonito do GrÃªmio em 2026? Veja os vÃ­deos e vote",
+          "resumo": "",
+          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/27/qual-foi-o-gol-mais-bonito-do-gremio-em-2026-veja-os-videos-e-vote.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "ReforÃ§o, Bruno Rodrigues mobiliza web duas vezes desde anÃºncio",
@@ -1464,12 +1456,44 @@
       ],
       "Internacional": [
         {
-          "titulo": "Crystal Palace x Arsenal - Campeonato Inglês 2026/27 - globoesporte.com",
+          "titulo": "Inter encaminha acerto com zagueiro ex-Palmeiras que estava em Israel",
+          "resumo": "",
+          "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/27/inter-encaminha-acerto-com-zagueiro-ex-palmeiras-que-estava-em-israel.ghtml",
+          "imagem": "",
+          "data": "2026-12-28T00:04:37+00:00",
+          "dataFmt": "28/12/2026 00:04"
+        },
+        {
+          "titulo": "Arsenal empata com Crystal Palace e vê cair diferença para o Manchester City",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/crystal-palace-Arsenal.ghtml",
           "imagem": "",
-          "data": "2026-12-27T20:53:57+00:00",
-          "dataFmt": "27/12/2026 20:53"
+          "data": "2026-12-27T21:08:58+00:00",
+          "dataFmt": "27/12/2026 21:08"
+        },
+        {
+          "titulo": "Piauiense Valéria se despede do Internacional após título da Copa do Brasil Feminina 2026",
+          "resumo": "",
+          "url": "https://ge.globo.com/pi/futebol/futebol-feminino/noticia/2026/12/27/piauiense-valeria-se-despede-do-internacional-apos-titulo-da-copa-do-brasil-feminina-2026.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T21:04:32+00:00",
+          "dataFmt": "27/12/2026 21:04"
+        },
+        {
+          "titulo": "João Pedro faz hat-trick no retorno à titularidade, e Chelsea vence o Coventry",
+          "resumo": "",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/coventry-city-Chelsea.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T21:02:12+00:00",
+          "dataFmt": "27/12/2026 21:02"
+        },
+        {
+          "titulo": "Bruno Henrique não renova e se despede do Inter: \"Não da maneira que gostaria\"",
+          "resumo": "",
+          "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/27/bruno-henrique-nao-renova-e-se-despede-do-inter-nao-da-maneira-que-gostaria.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T20:56:53+00:00",
+          "dataFmt": "27/12/2026 20:56"
         },
         {
           "titulo": "Manchester United vence o Nottingham Forest e deixa zona de rebaixamento",
@@ -1478,14 +1502,6 @@
           "imagem": "",
           "data": "2026-12-27T20:40:02+00:00",
           "dataFmt": "27/12/2026 20:40"
-        },
-        {
-          "titulo": "João Pedro faz hat-trick no retorno à titularidade, e Chelsea vence o Coventry",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/coventry-city-Chelsea.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T16:38:39+00:00",
-          "dataFmt": "27/12/2026 16:38"
         },
         {
           "titulo": "Inter recebe sondagem do mercado árabe por Sanabria; saiba mais",
@@ -1512,36 +1528,12 @@
           "dataFmt": "27/12/2026 16:04"
         },
         {
-          "titulo": "PSG prepara oferta de R$ 483 milhões por joia turca da Juventus",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/27/psg-prepara-oferta-de-r-483-milhoes-por-joia-turca-da-juventus.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T11:19:01+00:00",
-          "dataFmt": "27/12/2026 11:19"
-        },
-        {
-          "titulo": "Qual foi o gol mais bonito do Inter em 2026? Veja os vídeos e vote",
+          "titulo": "Qual foi o gol mais bonito do Inter em 2026? Veja os vÃ­deos e vote",
           "resumo": "",
           "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/27/qual-foi-o-gol-mais-bonito-do-inter-em-2026-veja-os-videos-e-vote.ghtml",
           "imagem": "",
-          "data": "2026-12-27T08:00:00+00:00",
-          "dataFmt": "27/12/2026 08:00"
-        },
-        {
-          "titulo": "Técnico do City cogita barrar Donnarumma: \"Não podemos continuar levando gols bobos\"",
-          "resumo": "",
-          "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/27/tecnico-do-city-cogita-barrar-donnarumma-nao-podemos-continuar-levando-gols-bobos.ghtml",
-          "imagem": "",
-          "data": "2026-12-27T07:00:02+00:00",
-          "dataFmt": "27/12/2026 07:00"
-        },
-        {
-          "titulo": "Inter aposta em conhecidos de Jair Ventura e do executivo para 2027",
-          "resumo": "",
-          "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/26/inter-aposta-em-reforcos-conhecidos-de-jair-ventura-e-executivo-para-2027.ghtml",
-          "imagem": "",
           "data": "",
-          "dataFmt": "26/12/2026"
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "Jair Ventura revela veto de Abel Braga a dancinha; saiba",
@@ -1562,6 +1554,14 @@
       ],
       "Mirassol": [
         {
+          "titulo": "Capitão do Mirassol, João Victor é vendido para o futebol japonês",
+          "resumo": "",
+          "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/27/capitao-do-mirassol-joao-victor-e-vendido-para-o-futebol-japones.ghtml",
+          "imagem": "",
+          "data": "2026-12-27T23:26:27+00:00",
+          "dataFmt": "27/12/2026 23:26"
+        },
+        {
           "titulo": "Mirassol se reapresenta para a temporada de 2027",
           "resumo": "",
           "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/27/mirassol-se-reapresenta-para-a-temporada-de-2027.ghtml",
@@ -1578,20 +1578,20 @@
           "dataFmt": "25/12/2026"
         },
         {
-          "titulo": "Victor Luis nÃ£o renova com o Mirassol e fica livre no mercado",
-          "resumo": "",
-          "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/24/ex-palmeiras-e-botafogo-victor-luis-nao-renova-com-o-mirassol-e-fica-livre-no-mercado.ghtml",
-          "imagem": "",
-          "data": "",
-          "dataFmt": "24/12/2026"
-        },
-        {
           "titulo": "ContrataÃ§Ãµes do Mirassol para 2027: veja quem chega, quem fica e quem vai embora",
           "resumo": "",
           "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/04/contratacoes-do-mirassol-para-2027-veja-quem-chega-quem-fica-e-quem-vai-embora.ghtml",
           "imagem": "",
           "data": "",
           "dataFmt": "04/12/2026"
+        },
+        {
+          "titulo": "Victor Luis nÃ£o renova com o Mirassol e fica livre no mercado",
+          "resumo": "",
+          "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/24/ex-palmeiras-e-botafogo-victor-luis-nao-renova-com-o-mirassol-e-fica-livre-no-mercado.ghtml",
+          "imagem": "",
+          "data": "",
+          "dataFmt": "24/12/2026"
         },
         {
           "titulo": "Mirassol anuncia renovaÃ§Ã£o do contrato de Lucas Oliveira",
@@ -1726,12 +1726,12 @@
           "dataFmt": "27/12/2026 14:00"
         },
         {
-          "titulo": "Vasco encaminha a saída de dez atletas e segue reformulação para enxugar elenco",
+          "titulo": "Vasco encaminha a saÃ­da de dez atletas e segue reformulaÃ§Ã£o no elenco",
           "resumo": "",
           "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/vasco-encaminha-a-saida-de-dez-atletas-e-segue-reformulacao-para-enxugar-elenco.ghtml",
           "imagem": "",
-          "data": "2026-12-27T07:00:01+00:00",
-          "dataFmt": "27/12/2026 07:00"
+          "data": "",
+          "dataFmt": "27/12/2026"
         },
         {
           "titulo": "ContrataÃ§Ãµes para 2027: veja quem chega, quem fica e quem vai embora",
@@ -1861,12 +1861,12 @@
   "tenis": {
     "geral": [
       {
-        "titulo": "Australiano Ã© suspenso por doping e trÃ¡fico de substÃ¢ncias proibidas",
+        "titulo": "Zverev e Musetti vencem na estreia e avançam à semifinal do Six Kings Slam",
         "resumo": "",
-        "url": "https://ge.globo.com/tenis/noticia/2026/12/24/australiano-recebe-suspensao-de-quatro-anos-por-doping-e-trafico-de-substancias-proibidas-no-tenis.ghtml",
+        "url": "https://ge.globo.com/tenis/noticia/2026/12/27/zverev-e-musetti-vencem-na-estreia-e-avancam-a-semifinal-do-six-kings-slam.ghtml",
         "imagem": "",
-        "data": "",
-        "dataFmt": "24/12/2026"
+        "data": "2026-12-27T21:56:54+00:00",
+        "dataFmt": "27/12/2026 21:56"
       },
       {
         "titulo": "JoÃ£o Fonseca desiste do ATP de Brisbane por lesÃ£o no joelho",
@@ -1883,6 +1883,14 @@
         "imagem": "",
         "data": "",
         "dataFmt": "23/12/2026"
+      },
+      {
+        "titulo": "Australiano Ã© suspenso por doping e trÃ¡fico de substÃ¢ncias proibidas",
+        "resumo": "",
+        "url": "https://ge.globo.com/tenis/noticia/2026/12/24/australiano-recebe-suspensao-de-quatro-anos-por-doping-e-trafico-de-substancias-proibidas-no-tenis.ghtml",
+        "imagem": "",
+        "data": "",
+        "dataFmt": "24/12/2026"
       },
       {
         "titulo": "JaponÃªs Ã© suspenso com puniÃ§Ã£o recorde no tÃªnis por doping",
@@ -1971,19 +1979,27 @@
         "imagem": "",
         "data": "",
         "dataFmt": "15/12/2026"
-      },
-      {
-        "titulo": "SequÃªncia incrÃ­vel de JoÃ£o Fonseca no Rio Open concorre a Ponto do Ano em premiaÃ§Ã£o da ATP; veja",
-        "resumo": "",
-        "url": "https://ge.globo.com/tenis/noticia/2026/12/14/sequencia-incrivel-de-joao-fonseca-no-rio-open-concorre-a-ponto-do-ano-em-premiacao-da-atp.ghtml",
-        "imagem": "",
-        "data": "",
-        "dataFmt": "14/12/2026"
       }
     ]
   },
   "basquete": {
     "geral": [
+      {
+        "titulo": "Flamengo derrota o Minas fora de casa e emplaca quarta vitória consecutiva no NBB",
+        "resumo": "",
+        "url": "https://ge.globo.com/basquete/noticia/2026/12/27/flamengo-derrota-o-minas-fora-de-casa-e-emplaca-quarta-vitoria-consecutiva-no-nbb.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T22:54:54+00:00",
+        "dataFmt": "27/12/2026 22:54"
+      },
+      {
+        "titulo": "Mogi vence o Pato e assume a liderança do NBB",
+        "resumo": "",
+        "url": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/basquete/nbb/noticia/2026/12/27/mogi-vence-o-pato-e-assume-a-lideranca-do-nbb.ghtml",
+        "imagem": "",
+        "data": "2026-12-27T21:58:59+00:00",
+        "dataFmt": "27/12/2026 21:58"
+      },
       {
         "titulo": "São José atropela o Brasília, passa dos 100 pontos e volta a vencer no NBB",
         "resumo": "",
@@ -2009,12 +2025,12 @@
         "dataFmt": "27/12/2026 16:21"
       },
       {
-        "titulo": "Cooper Flagg bate novo recorde na NBA para liderar vitória do Dallas Mavericks sobre o Phoenix Suns",
+        "titulo": "Cooper Flagg bate novo recorde na NBA para liderar vitÃ³ria do Dallas Mavericks sobre o Phoenix Suns",
         "resumo": "",
         "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/27/cooper-flagg-bate-novo-recorde-na-nba-para-liderar-vitoria-do-dallas-mavericks-sobre-o-phoenix-suns.ghtml",
         "imagem": "",
-        "data": "2026-12-27T07:31:29+00:00",
-        "dataFmt": "27/12/2026 07:31"
+        "data": "",
+        "dataFmt": "27/12/2026"
       },
       {
         "titulo": "Mogi x Pato Basquete pelo NBB: horÃ¡rio e onde assistir ao vivo",
@@ -2087,22 +2103,6 @@
         "imagem": "",
         "data": "",
         "dataFmt": "24/12/2026"
-      },
-      {
-        "titulo": "David Jackson decide no fim, Franca vence BrasÃ­lia e alcanÃ§a 10Âª vitÃ³ria seguida no NBB",
-        "resumo": "",
-        "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/12/23/david-jackson-decide-no-fim-franca-vence-brasilia-e-alcanca-10a-vitoria-seguida-no-nbb.ghtml",
-        "imagem": "",
-        "data": "",
-        "dataFmt": "23/12/2026"
-      },
-      {
-        "titulo": "NBB: Yago Mateus brilha, e Flamengo vence Pinheiros na Arena NiterÃ³i",
-        "resumo": "",
-        "url": "https://ge.globo.com/basquete/nbb/noticia/2026/12/23/nbb-yago-mateus-brilha-e-flamengo-vence-pinheiros-na-arena-niteroi.ghtml",
-        "imagem": "",
-        "data": "",
-        "dataFmt": "23/12/2026"
       }
     ]
   },
@@ -2117,12 +2117,12 @@
         "dataFmt": "27/12/2026 18:29"
       },
       {
-        "titulo": "Rio de Janeiro lidera ranking de atletas e vitórias no Jungle Fight em 2026",
+        "titulo": "Rio de Janeiro lidera ranking de atletas e vitÃ³rias no Jungle Fight em 2026",
         "resumo": "",
         "url": "https://ge.globo.com/combate/noticia/2026/12/27/rio-de-janeiro-lidera-ranking-de-atletas-e-vitorias-no-jungle-fight-em-2026.ghtml",
         "imagem": "",
-        "data": "2026-12-27T11:00:00+00:00",
-        "dataFmt": "27/12/2026 11:00"
+        "data": "",
+        "dataFmt": "27/12/2026"
       },
       {
         "titulo": "Lyoto Ã© finalizado em evento de grappling na GeÃ³rgia; assista",
